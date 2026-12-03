@@ -1,0 +1,9 @@
+source_copy/forward_1p21M_prevention_sim_copy/repos/sky-ari-ai/sky-logistics-app.zip
+source_copy/forward_1p21M_prevention_sim_copy/data/COMBINED_all_runs_raw.csv.gz
+source_copy/forward_1p21M_prevention_sim_copy/data/raw_00_baseline.csv
+source_copy/forward_1p21M_prevention_sim_copy/data/raw_01_single_lever.csv
+source_copy/forward_1p21M_prevention_sim_copy/data/raw_02_fine_tipping.csv
+source_copy/forward_1p21M_prevention_sim_copy/data/raw_03_timing.csv
+source_copy/forward_1p21M_prevention_sim_copy/data/raw_04_pairs.csv
+source_copy/forward_1p21M_prevention_sim_copy/data/raw_05_triples.csv
+source_copy/forward_1p21M_prevention_sim_copy/data/raw_06_quads_and_all.csv
