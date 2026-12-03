@@ -1,0 +1,841 @@
+config,t,shed_cell_can_colonize,V[C],V[Df0],V[Df1],V[Df2],V[Dl],V[O]
+"native_baseline (open loop, native colouring)",120,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",119,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",118,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",117,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",116,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",115,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",114,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",113,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",112,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",111,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",110,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",109,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",108,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",107,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",106,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",105,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",104,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",103,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",102,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",101,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",100,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",99,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",98,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",97,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",96,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",95,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",94,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",93,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",92,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",91,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",90,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",89,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",88,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",87,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",86,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",85,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",84,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",83,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",82,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",81,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",80,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",79,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",78,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",77,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",76,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",75,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",74,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",73,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",72,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",71,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",70,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",69,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",68,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",67,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",66,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",65,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",64,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",63,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",62,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",61,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",60,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",59,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",58,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",57,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",56,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",55,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",54,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",53,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",52,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",51,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",50,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",49,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",48,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",47,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",46,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",45,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",44,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",43,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",42,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",41,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",40,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",39,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",38,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",37,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",36,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",35,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",34,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",33,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",32,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",31,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",30,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",29,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",28,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",27,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",26,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",25,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",24,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",23,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",22,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",21,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",20,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",19,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",18,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",17,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",16,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",15,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",14,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",13,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",12,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",11,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",10,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",9,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",8,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",7,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",6,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",5,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",4,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",3,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",2,True,True,True,True,True,True,True
+"native_baseline (open loop, native colouring)",1,True,True,True,True,True,True,True
+"S* closed loop, omega = omega*",120,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",119,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",118,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",117,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",116,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",115,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",114,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",113,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",112,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",111,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",110,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",109,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",108,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",107,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",106,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",105,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",104,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",103,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",102,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",101,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",100,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",99,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",98,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",97,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",96,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",95,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",94,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",93,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",92,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",91,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",90,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",89,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",88,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",87,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",86,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",85,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",84,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",83,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",82,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",81,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",80,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",79,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",78,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",77,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",76,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",75,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",74,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",73,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",72,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",71,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",70,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",69,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",68,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",67,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",66,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",65,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",64,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",63,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",62,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",61,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",60,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",59,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",58,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",57,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",56,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",55,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",54,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",53,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",52,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",51,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",50,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",49,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",48,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",47,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",46,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",45,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",44,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",43,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",42,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",41,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",40,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",39,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",38,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",37,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",36,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",35,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",34,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",33,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",32,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",31,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",30,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",29,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",28,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",27,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",26,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",25,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",24,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",23,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",22,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",21,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",20,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",19,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",18,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",17,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",16,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",15,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",14,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",13,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",12,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",11,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",10,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",9,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",8,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",7,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",6,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",5,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",4,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",3,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",2,False,False,False,False,False,True,True
+"S* closed loop, omega = omega*",1,False,False,False,False,False,True,True
+"closed loop, omega = 4 (below omega*)",120,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",119,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",118,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",117,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",116,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",115,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",114,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",113,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",112,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",111,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",110,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",109,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",108,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",107,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",106,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",105,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",104,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",103,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",102,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",101,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",100,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",99,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",98,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",97,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",96,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",95,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",94,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",93,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",92,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",91,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",90,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",89,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",88,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",87,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",86,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",85,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",84,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",83,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",82,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",81,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",80,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",79,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",78,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",77,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",76,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",75,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",74,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",73,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",72,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",71,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",70,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",69,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",68,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",67,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",66,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",65,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",64,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",63,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",62,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",61,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",60,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",59,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",58,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",57,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",56,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",55,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",54,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",53,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",52,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",51,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",50,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",49,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",48,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",47,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",46,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",45,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",44,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",43,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",42,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",41,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",40,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",39,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",38,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",37,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",36,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",35,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",34,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",33,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",32,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",31,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",30,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",29,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",28,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",27,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",26,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",25,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",24,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",23,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",22,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",21,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",20,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",19,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",18,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",17,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",16,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",15,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",14,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",13,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",12,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",11,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",10,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",9,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",8,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",7,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",6,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",5,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",4,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",3,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",2,True,True,True,True,True,True,True
+"closed loop, omega = 4 (below omega*)",1,True,True,True,True,True,True,True
+"static rim weave, bowl 0, escapes closed",120,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",119,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",118,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",117,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",116,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",115,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",114,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",113,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",112,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",111,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",110,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",109,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",108,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",107,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",106,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",105,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",104,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",103,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",102,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",101,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",100,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",99,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",98,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",97,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",96,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",95,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",94,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",93,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",92,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",91,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",90,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",89,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",88,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",87,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",86,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",85,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",84,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",83,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",82,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",81,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",80,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",79,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",78,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",77,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",76,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",75,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",74,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",73,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",72,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",71,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",70,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",69,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",68,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",67,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",66,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",65,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",64,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",63,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",62,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",61,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",60,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",59,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",58,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",57,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",56,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",55,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",54,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",53,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",52,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",51,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",50,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",49,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",48,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",47,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",46,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",45,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",44,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",43,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",42,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",41,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",40,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",39,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",38,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",37,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",36,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",35,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",34,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",33,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",32,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",31,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",30,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",29,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",28,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",27,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",26,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",25,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",24,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",23,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",22,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",21,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",20,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",19,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",18,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",17,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",16,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",15,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",14,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",13,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",12,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",11,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",10,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",9,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",8,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",7,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",6,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",5,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",4,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",3,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",2,False,False,False,False,False,True,True
+"static rim weave, bowl 0, escapes closed",1,False,False,False,False,False,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",120,False,False,False,False,False,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",119,False,False,False,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",118,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",117,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",116,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",115,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",114,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",113,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",112,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",111,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",110,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",109,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",108,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",107,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",106,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",105,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",104,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",103,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",102,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",101,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",100,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",99,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",98,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",97,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",96,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",95,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",94,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",93,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",92,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",91,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",90,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",89,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",88,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",87,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",86,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",85,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",84,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",83,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",82,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",81,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",80,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",79,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",78,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",77,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",76,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",75,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",74,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",73,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",72,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",71,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",70,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",69,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",68,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",67,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",66,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",65,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",64,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",63,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",62,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",61,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",60,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",59,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",58,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",57,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",56,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",55,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",54,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",53,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",52,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",51,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",50,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",49,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",48,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",47,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",46,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",45,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",44,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",43,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",42,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",41,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",40,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",39,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",38,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",37,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",36,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",35,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",34,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",33,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",32,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",31,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",30,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",29,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",28,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",27,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",26,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",25,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",24,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",23,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",22,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",21,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",20,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",19,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",18,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",17,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",16,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",15,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",14,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",13,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",12,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",11,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",10,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",9,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",8,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",7,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",6,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",5,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",4,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",3,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",2,True,True,True,True,True,True,True
+"static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON",1,True,True,True,True,True,True,True
+barrier 0.55 (open loop),120,False,False,False,False,False,False,True
+barrier 0.55 (open loop),119,False,False,False,False,False,False,True
+barrier 0.55 (open loop),118,False,False,False,False,False,False,True
+barrier 0.55 (open loop),117,False,False,False,False,False,False,True
+barrier 0.55 (open loop),116,False,False,False,False,False,False,True
+barrier 0.55 (open loop),115,False,False,False,False,False,False,True
+barrier 0.55 (open loop),114,False,False,False,False,False,False,True
+barrier 0.55 (open loop),113,False,False,False,False,False,False,True
+barrier 0.55 (open loop),112,False,False,False,False,False,False,True
+barrier 0.55 (open loop),111,False,False,False,False,False,False,True
+barrier 0.55 (open loop),110,False,False,False,False,False,False,True
+barrier 0.55 (open loop),109,False,False,False,False,False,False,True
+barrier 0.55 (open loop),108,False,False,False,False,False,False,True
+barrier 0.55 (open loop),107,False,False,False,False,False,False,True
+barrier 0.55 (open loop),106,False,False,False,False,False,False,True
+barrier 0.55 (open loop),105,False,False,False,False,False,False,True
+barrier 0.55 (open loop),104,False,False,False,False,False,False,True
+barrier 0.55 (open loop),103,False,False,False,False,False,False,True
+barrier 0.55 (open loop),102,False,False,False,False,False,False,True
+barrier 0.55 (open loop),101,False,False,False,False,False,False,True
+barrier 0.55 (open loop),100,False,False,False,False,False,False,True
+barrier 0.55 (open loop),99,False,False,False,False,False,False,True
+barrier 0.55 (open loop),98,False,False,False,False,False,False,True
+barrier 0.55 (open loop),97,False,False,False,False,False,False,True
+barrier 0.55 (open loop),96,False,False,False,False,False,False,True
+barrier 0.55 (open loop),95,False,False,False,False,False,False,True
+barrier 0.55 (open loop),94,False,False,False,False,False,False,True
+barrier 0.55 (open loop),93,False,False,False,False,False,False,True
+barrier 0.55 (open loop),92,False,False,False,False,False,False,True
+barrier 0.55 (open loop),91,False,False,False,False,False,False,True
+barrier 0.55 (open loop),90,False,False,False,False,False,False,True
+barrier 0.55 (open loop),89,False,False,False,False,False,False,True
+barrier 0.55 (open loop),88,False,False,False,False,False,False,True
+barrier 0.55 (open loop),87,False,False,False,False,False,False,True
+barrier 0.55 (open loop),86,False,False,False,False,False,False,True
+barrier 0.55 (open loop),85,False,False,False,False,False,False,True
+barrier 0.55 (open loop),84,False,False,False,False,False,False,True
+barrier 0.55 (open loop),83,False,False,False,False,False,False,True
+barrier 0.55 (open loop),82,False,False,False,False,False,False,True
+barrier 0.55 (open loop),81,False,False,False,False,False,False,True
+barrier 0.55 (open loop),80,False,False,False,False,False,False,True
+barrier 0.55 (open loop),79,False,False,False,False,False,False,True
+barrier 0.55 (open loop),78,False,False,False,False,False,False,True
+barrier 0.55 (open loop),77,False,False,False,False,False,False,True
+barrier 0.55 (open loop),76,False,False,False,False,False,False,True
+barrier 0.55 (open loop),75,False,False,False,False,False,False,True
+barrier 0.55 (open loop),74,False,False,False,False,False,False,True
+barrier 0.55 (open loop),73,False,False,False,False,False,False,True
+barrier 0.55 (open loop),72,False,False,False,False,False,False,True
+barrier 0.55 (open loop),71,False,False,False,False,False,False,True
+barrier 0.55 (open loop),70,False,False,False,False,False,False,True
+barrier 0.55 (open loop),69,False,False,False,False,False,False,True
+barrier 0.55 (open loop),68,False,False,False,False,False,False,True
+barrier 0.55 (open loop),67,False,False,False,False,False,False,True
+barrier 0.55 (open loop),66,False,False,False,False,False,False,True
+barrier 0.55 (open loop),65,False,False,False,False,False,False,True
+barrier 0.55 (open loop),64,False,False,False,False,False,False,True
+barrier 0.55 (open loop),63,False,False,False,False,False,False,True
+barrier 0.55 (open loop),62,False,False,False,False,False,False,True
+barrier 0.55 (open loop),61,False,False,False,False,False,False,True
+barrier 0.55 (open loop),60,False,False,False,False,False,False,True
+barrier 0.55 (open loop),59,False,False,False,False,False,False,True
+barrier 0.55 (open loop),58,False,False,False,False,False,False,True
+barrier 0.55 (open loop),57,False,False,False,False,False,False,True
+barrier 0.55 (open loop),56,False,False,False,False,False,False,True
+barrier 0.55 (open loop),55,False,False,False,False,False,False,True
+barrier 0.55 (open loop),54,False,False,False,False,False,False,True
+barrier 0.55 (open loop),53,False,False,False,False,False,False,True
+barrier 0.55 (open loop),52,False,False,False,False,False,False,True
+barrier 0.55 (open loop),51,False,False,False,False,False,False,True
+barrier 0.55 (open loop),50,False,False,False,False,False,False,True
+barrier 0.55 (open loop),49,False,False,False,False,False,False,True
+barrier 0.55 (open loop),48,False,False,False,False,False,False,True
+barrier 0.55 (open loop),47,False,False,False,False,False,False,True
+barrier 0.55 (open loop),46,False,False,False,False,False,False,True
+barrier 0.55 (open loop),45,False,False,False,False,False,False,True
+barrier 0.55 (open loop),44,False,False,False,False,False,False,True
+barrier 0.55 (open loop),43,False,False,False,False,False,False,True
+barrier 0.55 (open loop),42,False,False,False,False,False,False,True
+barrier 0.55 (open loop),41,False,False,False,False,False,False,True
+barrier 0.55 (open loop),40,False,False,False,False,False,False,True
+barrier 0.55 (open loop),39,False,False,False,False,False,False,True
+barrier 0.55 (open loop),38,False,False,False,False,False,False,True
+barrier 0.55 (open loop),37,False,False,False,False,False,False,True
+barrier 0.55 (open loop),36,False,False,False,False,False,False,True
+barrier 0.55 (open loop),35,False,False,False,False,False,False,True
+barrier 0.55 (open loop),34,False,False,False,False,False,False,True
+barrier 0.55 (open loop),33,False,False,False,False,False,False,True
+barrier 0.55 (open loop),32,False,False,False,False,False,False,True
+barrier 0.55 (open loop),31,False,False,False,False,False,False,True
+barrier 0.55 (open loop),30,False,False,False,False,False,False,True
+barrier 0.55 (open loop),29,False,False,False,False,False,False,True
+barrier 0.55 (open loop),28,False,False,False,False,False,False,True
+barrier 0.55 (open loop),27,False,False,False,False,False,False,True
+barrier 0.55 (open loop),26,False,False,False,False,False,False,True
+barrier 0.55 (open loop),25,False,False,False,False,False,False,True
+barrier 0.55 (open loop),24,False,False,False,False,False,False,True
+barrier 0.55 (open loop),23,False,False,False,False,False,False,True
+barrier 0.55 (open loop),22,False,False,False,False,False,False,True
+barrier 0.55 (open loop),21,False,False,False,False,False,False,True
+barrier 0.55 (open loop),20,False,False,False,False,False,False,True
+barrier 0.55 (open loop),19,False,False,False,False,False,False,True
+barrier 0.55 (open loop),18,False,False,False,False,False,False,True
+barrier 0.55 (open loop),17,False,False,False,False,False,False,True
+barrier 0.55 (open loop),16,False,False,False,False,False,False,True
+barrier 0.55 (open loop),15,False,False,False,False,False,False,True
+barrier 0.55 (open loop),14,False,False,False,False,False,False,True
+barrier 0.55 (open loop),13,False,False,False,False,False,False,True
+barrier 0.55 (open loop),12,False,False,False,False,False,False,True
+barrier 0.55 (open loop),11,False,False,False,False,False,False,True
+barrier 0.55 (open loop),10,False,False,False,False,False,False,True
+barrier 0.55 (open loop),9,False,False,False,False,False,False,True
+barrier 0.55 (open loop),8,False,False,False,False,False,False,True
+barrier 0.55 (open loop),7,False,False,False,False,False,False,True
+barrier 0.55 (open loop),6,False,False,False,False,False,False,True
+barrier 0.55 (open loop),5,False,False,False,False,False,False,True
+barrier 0.55 (open loop),4,False,False,False,False,False,False,True
+barrier 0.55 (open loop),3,False,False,False,False,False,False,True
+barrier 0.55 (open loop),2,False,False,False,False,False,False,True
+barrier 0.55 (open loop),1,False,False,False,False,False,False,True
+barrier 0.54 (open loop),120,True,True,True,True,True,True,True
+barrier 0.54 (open loop),119,True,True,True,True,True,True,True
+barrier 0.54 (open loop),118,True,True,True,True,True,True,True
+barrier 0.54 (open loop),117,True,True,True,True,True,True,True
+barrier 0.54 (open loop),116,True,True,True,True,True,True,True
+barrier 0.54 (open loop),115,True,True,True,True,True,True,True
+barrier 0.54 (open loop),114,True,True,True,True,True,True,True
+barrier 0.54 (open loop),113,True,True,True,True,True,True,True
+barrier 0.54 (open loop),112,True,True,True,True,True,True,True
+barrier 0.54 (open loop),111,True,True,True,True,True,True,True
+barrier 0.54 (open loop),110,True,True,True,True,True,True,True
+barrier 0.54 (open loop),109,True,True,True,True,True,True,True
+barrier 0.54 (open loop),108,True,True,True,True,True,True,True
+barrier 0.54 (open loop),107,True,True,True,True,True,True,True
+barrier 0.54 (open loop),106,True,True,True,True,True,True,True
+barrier 0.54 (open loop),105,True,True,True,True,True,True,True
+barrier 0.54 (open loop),104,True,True,True,True,True,True,True
+barrier 0.54 (open loop),103,True,True,True,True,True,True,True
+barrier 0.54 (open loop),102,True,True,True,True,True,True,True
+barrier 0.54 (open loop),101,True,True,True,True,True,True,True
+barrier 0.54 (open loop),100,True,True,True,True,True,True,True
+barrier 0.54 (open loop),99,True,True,True,True,True,True,True
+barrier 0.54 (open loop),98,True,True,True,True,True,True,True
+barrier 0.54 (open loop),97,True,True,True,True,True,True,True
+barrier 0.54 (open loop),96,True,True,True,True,True,True,True
+barrier 0.54 (open loop),95,True,True,True,True,True,True,True
+barrier 0.54 (open loop),94,True,True,True,True,True,True,True
+barrier 0.54 (open loop),93,True,True,True,True,True,True,True
+barrier 0.54 (open loop),92,True,True,True,True,True,True,True
+barrier 0.54 (open loop),91,True,True,True,True,True,True,True
+barrier 0.54 (open loop),90,True,True,True,True,True,True,True
+barrier 0.54 (open loop),89,True,True,True,True,True,True,True
+barrier 0.54 (open loop),88,True,True,True,True,True,True,True
+barrier 0.54 (open loop),87,True,True,True,True,True,True,True
+barrier 0.54 (open loop),86,True,True,True,True,True,True,True
+barrier 0.54 (open loop),85,True,True,True,True,True,True,True
+barrier 0.54 (open loop),84,True,True,True,True,True,True,True
+barrier 0.54 (open loop),83,True,True,True,True,True,True,True
+barrier 0.54 (open loop),82,True,True,True,True,True,True,True
+barrier 0.54 (open loop),81,True,True,True,True,True,True,True
+barrier 0.54 (open loop),80,True,True,True,True,True,True,True
+barrier 0.54 (open loop),79,True,True,True,True,True,True,True
+barrier 0.54 (open loop),78,True,True,True,True,True,True,True
+barrier 0.54 (open loop),77,True,True,True,True,True,True,True
+barrier 0.54 (open loop),76,True,True,True,True,True,True,True
+barrier 0.54 (open loop),75,True,True,True,True,True,True,True
+barrier 0.54 (open loop),74,True,True,True,True,True,True,True
+barrier 0.54 (open loop),73,True,True,True,True,True,True,True
+barrier 0.54 (open loop),72,True,True,True,True,True,True,True
+barrier 0.54 (open loop),71,True,True,True,True,True,True,True
+barrier 0.54 (open loop),70,True,True,True,True,True,True,True
+barrier 0.54 (open loop),69,True,True,True,True,True,True,True
+barrier 0.54 (open loop),68,True,True,True,True,True,True,True
+barrier 0.54 (open loop),67,True,True,True,True,True,True,True
+barrier 0.54 (open loop),66,True,True,True,True,True,True,True
+barrier 0.54 (open loop),65,True,True,True,True,True,True,True
+barrier 0.54 (open loop),64,True,True,True,True,True,True,True
+barrier 0.54 (open loop),63,True,True,True,True,True,True,True
+barrier 0.54 (open loop),62,True,True,True,True,True,True,True
+barrier 0.54 (open loop),61,True,True,True,True,True,True,True
+barrier 0.54 (open loop),60,True,True,True,True,True,True,True
+barrier 0.54 (open loop),59,True,True,True,True,True,True,True
+barrier 0.54 (open loop),58,True,True,True,True,True,True,True
+barrier 0.54 (open loop),57,True,True,True,True,True,True,True
+barrier 0.54 (open loop),56,True,True,True,True,True,True,True
+barrier 0.54 (open loop),55,True,True,True,True,True,True,True
+barrier 0.54 (open loop),54,True,True,True,True,True,True,True
+barrier 0.54 (open loop),53,True,True,True,True,True,True,True
+barrier 0.54 (open loop),52,True,True,True,True,True,True,True
+barrier 0.54 (open loop),51,True,True,True,True,True,True,True
+barrier 0.54 (open loop),50,True,True,True,True,True,True,True
+barrier 0.54 (open loop),49,True,True,True,True,True,True,True
+barrier 0.54 (open loop),48,True,True,True,True,True,True,True
+barrier 0.54 (open loop),47,True,True,True,True,True,True,True
+barrier 0.54 (open loop),46,True,True,True,True,True,True,True
+barrier 0.54 (open loop),45,True,True,True,True,True,True,True
+barrier 0.54 (open loop),44,True,True,True,True,True,True,True
+barrier 0.54 (open loop),43,True,True,True,True,True,True,True
+barrier 0.54 (open loop),42,True,True,True,True,True,True,True
+barrier 0.54 (open loop),41,True,True,True,True,True,True,True
+barrier 0.54 (open loop),40,True,True,True,True,True,True,True
+barrier 0.54 (open loop),39,True,True,True,True,True,True,True
+barrier 0.54 (open loop),38,True,True,True,True,True,True,True
+barrier 0.54 (open loop),37,True,True,True,True,True,True,True
+barrier 0.54 (open loop),36,True,True,True,True,True,True,True
+barrier 0.54 (open loop),35,True,True,True,True,True,True,True
+barrier 0.54 (open loop),34,True,True,True,True,True,True,True
+barrier 0.54 (open loop),33,True,True,True,True,True,True,True
+barrier 0.54 (open loop),32,True,True,True,True,True,True,True
+barrier 0.54 (open loop),31,True,True,True,True,True,True,True
+barrier 0.54 (open loop),30,True,True,True,True,True,True,True
+barrier 0.54 (open loop),29,True,True,True,True,True,True,True
+barrier 0.54 (open loop),28,True,True,True,True,True,True,True
+barrier 0.54 (open loop),27,True,True,True,True,True,True,True
+barrier 0.54 (open loop),26,True,True,True,True,True,True,True
+barrier 0.54 (open loop),25,True,True,True,True,True,True,True
+barrier 0.54 (open loop),24,True,True,True,True,True,True,True
+barrier 0.54 (open loop),23,True,True,True,True,True,True,True
+barrier 0.54 (open loop),22,True,True,True,True,True,True,True
+barrier 0.54 (open loop),21,True,True,True,True,True,True,True
+barrier 0.54 (open loop),20,True,True,True,True,True,True,True
+barrier 0.54 (open loop),19,True,True,True,True,True,True,True
+barrier 0.54 (open loop),18,True,True,True,True,True,True,True
+barrier 0.54 (open loop),17,True,True,True,True,True,True,True
+barrier 0.54 (open loop),16,True,True,True,True,True,True,True
+barrier 0.54 (open loop),15,True,True,True,True,True,True,True
+barrier 0.54 (open loop),14,True,True,True,True,True,True,True
+barrier 0.54 (open loop),13,True,True,True,True,True,True,True
+barrier 0.54 (open loop),12,True,True,True,True,True,True,True
+barrier 0.54 (open loop),11,True,True,True,True,True,True,True
+barrier 0.54 (open loop),10,True,True,True,True,True,True,True
+barrier 0.54 (open loop),9,True,True,True,True,True,True,True
+barrier 0.54 (open loop),8,True,True,True,True,True,True,True
+barrier 0.54 (open loop),7,True,True,True,True,True,True,True
+barrier 0.54 (open loop),6,True,True,True,True,True,True,True
+barrier 0.54 (open loop),5,True,True,True,True,True,True,True
+barrier 0.54 (open loop),4,True,True,True,True,True,True,True
+barrier 0.54 (open loop),3,True,True,True,True,True,True,True
+barrier 0.54 (open loop),2,True,True,True,True,True,True,True
+barrier 0.54 (open loop),1,True,True,True,True,True,True,True

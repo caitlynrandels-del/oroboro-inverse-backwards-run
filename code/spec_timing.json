@@ -1,0 +1,58 @@
+{
+ "stress": {
+  "exit_p": 0.1,
+  "col_accept": 1.0,
+  "col_threshold_pref": 0.0,
+  "col_threshold_other": 0.0,
+  "native.hop_from_frustrated": 1.0,
+  "native.repair_rate": 0.5
+ },
+ "arms": [
+  {
+   "name": "T_closed_start_2",
+   "group": "timing",
+   "n": 1000,
+   "P": {
+    "native.closed_loop": true,
+    "native.closed_loop_start": 2
+   }
+  },
+  {
+   "name": "T_closed_start_12",
+   "group": "timing",
+   "n": 1000,
+   "P": {
+    "native.closed_loop": true,
+    "native.closed_loop_start": 12
+   }
+  },
+  {
+   "name": "T_closed_start_60",
+   "group": "timing",
+   "n": 1000,
+   "P": {
+    "native.closed_loop": true,
+    "native.closed_loop_start": 60
+   }
+  },
+  {
+   "name": "T_closed_start_108",
+   "group": "timing",
+   "n": 1000,
+   "P": {
+    "native.closed_loop": true,
+    "native.closed_loop_start": 108
+   }
+  },
+  {
+   "name": "Ts_closed_start_60_stress",
+   "group": "timing",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "native.closed_loop_start": 60
+   },
+   "stress": true
+  }
+ ]
+}

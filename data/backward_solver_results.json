@@ -1,0 +1,503 @@
+{
+ "sup_score": 1.0,
+ "inf_score": 0.0,
+ "sup_score_argmax": {
+  "weights": "weights",
+  "epi": 0.5,
+  "fit": 1.0,
+  "mean_epi": 0.0,
+  "H": 1.0,
+  "perm": 1.0
+ },
+ "omega_star": 9.0,
+ "sup_fo_by_organ": {
+  "Prostate": {
+   "bone": 0.85,
+   "lung": 0.25,
+   "liver": 0.18,
+   "lymph": 0.3
+  },
+  "ER+ Breast": {
+   "bone": 0.7,
+   "lung": 0.4,
+   "liver": 0.35,
+   "brain": 0.2
+  },
+  "Lung": {
+   "lung": 0.6,
+   "bone": 0.45,
+   "liver": 0.4,
+   "brain": 0.5
+  },
+  "Melanoma": {
+   "lung": 0.55,
+   "skin": 0.5,
+   "liver": 0.4,
+   "brain": 0.45
+  },
+  "Colorectal": {
+   "liver": 0.75,
+   "lung": 0.4,
+   "bone": 0.25,
+   "peritoneum": 0.35
+  }
+ },
+ "per_cancer_exact_bounds": {
+  "Prostate": {
+   "barrier_min": 0.55,
+   "organ_perm_scale_max": 0.352941,
+   "seed_threshold_min": 0.85
+  },
+  "ER+ Breast": {
+   "barrier_min": 0.4,
+   "organ_perm_scale_max": 0.428571,
+   "seed_threshold_min": 0.7
+  },
+  "Lung": {
+   "barrier_min": 0.3,
+   "organ_perm_scale_max": 0.5,
+   "seed_threshold_min": 0.6
+  },
+  "Melanoma": {
+   "barrier_min": 0.25,
+   "organ_perm_scale_max": 0.545455,
+   "seed_threshold_min": 0.55
+  },
+  "Colorectal": {
+   "barrier_min": 0.45,
+   "organ_perm_scale_max": 0.4,
+   "seed_threshold_min": 0.75
+  },
+  "ALL (one setting for all five)": {
+   "barrier_min": 0.55,
+   "organ_perm_scale_max": 0.352941,
+   "seed_threshold_min": 0.85
+  }
+ },
+ "configs": {
+  "native_baseline (open loop, native colouring)": {
+   "predicates": {
+    "shed": true,
+    "arrest": true,
+    "commit": true,
+    "seed": true,
+    "land_locked": true,
+    "wake": true,
+    "establish": true,
+    "accept": true,
+    "hop": true,
+    "adapt": true,
+    "repair": true
+   },
+   "colonization_reachable": true,
+   "latest_shed_month_that_can_colonize_by_120": 120,
+   "min_months_to_overt": {
+    "C": 1,
+    "Df0": 1,
+    "Df1": 1,
+    "Df2": 1,
+    "Dl": 1,
+    "O": 0,
+    "P": 1
+   }
+  },
+  "S* closed loop, omega = omega*": {
+   "predicates": {
+    "shed": true,
+    "arrest": true,
+    "commit": true,
+    "seed": true,
+    "land_locked": false,
+    "wake": true,
+    "establish": true,
+    "accept": true,
+    "hop": false,
+    "adapt": false,
+    "repair": false
+   },
+   "colonization_reachable": false,
+   "latest_shed_month_that_can_colonize_by_120": null,
+   "min_months_to_overt": {
+    "C": null,
+    "Df0": null,
+    "Df1": null,
+    "Df2": null,
+    "Dl": 1,
+    "O": 0,
+    "P": null
+   }
+  },
+  "closed loop, omega = 4 (below omega*)": {
+   "predicates": {
+    "shed": true,
+    "arrest": true,
+    "commit": true,
+    "seed": true,
+    "land_locked": true,
+    "wake": true,
+    "establish": true,
+    "accept": true,
+    "hop": true,
+    "adapt": true,
+    "repair": true
+   },
+   "colonization_reachable": true,
+   "latest_shed_month_that_can_colonize_by_120": 120,
+   "min_months_to_overt": {
+    "C": 1,
+    "Df0": 1,
+    "Df1": 1,
+    "Df2": 1,
+    "Dl": 1,
+    "O": 0,
+    "P": 1
+   }
+  },
+  "static rim weave, bowl 0, escapes closed": {
+   "predicates": {
+    "shed": true,
+    "arrest": true,
+    "commit": true,
+    "seed": true,
+    "land_locked": false,
+    "wake": true,
+    "establish": true,
+    "accept": true,
+    "hop": false,
+    "adapt": false,
+    "repair": false
+   },
+   "colonization_reachable": false,
+   "latest_shed_month_that_can_colonize_by_120": null,
+   "min_months_to_overt": {
+    "C": null,
+    "Df0": null,
+    "Df1": null,
+    "Df2": null,
+    "Dl": 1,
+    "O": 0,
+    "P": null
+   }
+  },
+  "static rim weave, bowl 0, hop/repair 0, AdaptOrDie ON": {
+   "predicates": {
+    "shed": true,
+    "arrest": true,
+    "commit": true,
+    "seed": true,
+    "land_locked": false,
+    "wake": true,
+    "establish": true,
+    "accept": true,
+    "hop": false,
+    "adapt": true,
+    "repair": false
+   },
+   "colonization_reachable": true,
+   "latest_shed_month_that_can_colonize_by_120": 118,
+   "min_months_to_overt": {
+    "C": 3,
+    "Df0": 3,
+    "Df1": 2,
+    "Df2": 2,
+    "Dl": 1,
+    "O": 0,
+    "P": 3
+   }
+  },
+  "barrier 0.55 (open loop)": {
+   "predicates": {
+    "shed": true,
+    "arrest": true,
+    "commit": true,
+    "seed": true,
+    "land_locked": true,
+    "wake": true,
+    "establish": false,
+    "accept": true,
+    "hop": true,
+    "adapt": true,
+    "repair": true
+   },
+   "colonization_reachable": false,
+   "latest_shed_month_that_can_colonize_by_120": null,
+   "min_months_to_overt": {
+    "C": null,
+    "Df0": null,
+    "Df1": null,
+    "Df2": null,
+    "Dl": null,
+    "O": 0,
+    "P": null
+   }
+  },
+  "barrier 0.54 (open loop)": {
+   "predicates": {
+    "shed": true,
+    "arrest": true,
+    "commit": true,
+    "seed": true,
+    "land_locked": true,
+    "wake": true,
+    "establish": true,
+    "accept": true,
+    "hop": true,
+    "adapt": true,
+    "repair": true
+   },
+   "colonization_reachable": true,
+   "latest_shed_month_that_can_colonize_by_120": 120,
+   "min_months_to_overt": {
+    "C": 1,
+    "Df0": 1,
+    "Df1": 1,
+    "Df2": 1,
+    "Dl": 1,
+    "O": 0,
+    "P": 1
+   }
+  }
+ },
+ "minimal_cuts_native": [
+  [
+   "shed"
+  ],
+  [
+   "arrest"
+  ],
+  [
+   "commit"
+  ],
+  [
+   "seed"
+  ],
+  [
+   "wake"
+  ],
+  [
+   "establish"
+  ],
+  [
+   "accept"
+  ],
+  [
+   "land_locked",
+   "hop",
+   "adapt",
+   "repair"
+  ]
+ ],
+ "milp_profiles": {
+  "unconstrained": {
+   "objective": 0.5499999999999994,
+   "barrier": 0.55,
+   "dorm_maintenance": 0.0,
+   "exit_p_multiplier": 1.0,
+   "col_accept": 0.65,
+   "shed_mult": 1.0,
+   "seed_threshold": 0.15,
+   "organ_perm_scale": 1.0,
+   "omega_hold_over_J": 0.0,
+   "cut_establish": 1.0,
+   "cut_exit0": 0.0,
+   "cut_maintenance1": 0.0,
+   "cut_accept0": 0.0,
+   "cut_shed0": 0.0,
+   "cut_seed": 0.0,
+   "closed_loop": 0.0,
+   "static_weave": 0.0
+  },
+  "no_degenerate (shedding and seeding kept)": {
+   "objective": 0.5499999999999994,
+   "barrier": 0.55,
+   "dorm_maintenance": 0.0,
+   "exit_p_multiplier": 1.0,
+   "col_accept": 0.65,
+   "shed_mult": 1.0,
+   "seed_threshold": 0.15,
+   "organ_perm_scale": 1.0,
+   "omega_hold_over_J": 0.0,
+   "cut_establish": 1.0,
+   "cut_exit0": 0.0,
+   "cut_maintenance1": 0.0,
+   "cut_accept0": 0.0,
+   "cut_shed0": 0.0,
+   "cut_seed": 0.0,
+   "closed_loop": 0.0,
+   "static_weave": 0.0
+  },
+  "user_S* (a) containment by frustrated loops + (b) Oasis 0.65 + (c) closed-loop reconciliation": {
+   "objective": 1.45,
+   "barrier": 0.0,
+   "dorm_maintenance": 0.0,
+   "exit_p_multiplier": 1.0,
+   "col_accept": 0.65,
+   "shed_mult": 1.0,
+   "seed_threshold": 0.15,
+   "organ_perm_scale": 1.0,
+   "omega_hold_over_J": 9.0,
+   "cut_establish": 0.0,
+   "cut_exit0": 0.0,
+   "cut_maintenance1": 0.0,
+   "cut_accept0": 0.0,
+   "cut_shed0": 0.0,
+   "cut_seed": 0.0,
+   "closed_loop": 1.0,
+   "static_weave": 0.0
+  }
+ },
+ "milp_families": {
+  "barrier": {
+   "objective": 0.5499999999999994,
+   "barrier": 0.55,
+   "dorm_maintenance": 0.0,
+   "exit_p_multiplier": 1.0,
+   "col_accept": 0.65,
+   "shed_mult": 1.0,
+   "seed_threshold": 0.15,
+   "organ_perm_scale": 1.0,
+   "omega_hold_over_J": 0.0,
+   "cut_establish": 1.0,
+   "cut_exit0": 0.0,
+   "cut_maintenance1": 0.0,
+   "cut_accept0": 0.0,
+   "cut_shed0": 0.0,
+   "cut_seed": 0.0,
+   "closed_loop": 0.0,
+   "static_weave": 0.0
+  },
+  "no_wake_exit0": {
+   "objective": 1.0,
+   "barrier": 0.0,
+   "dorm_maintenance": 0.0,
+   "exit_p_multiplier": 0.0,
+   "col_accept": 0.65,
+   "shed_mult": 1.0,
+   "seed_threshold": 0.15,
+   "organ_perm_scale": 1.0,
+   "omega_hold_over_J": 0.0,
+   "cut_establish": 0.0,
+   "cut_exit0": 1.0,
+   "cut_maintenance1": 0.0,
+   "cut_accept0": 0.0,
+   "cut_shed0": 0.0,
+   "cut_seed": 0.0,
+   "closed_loop": 0.0,
+   "static_weave": 0.0
+  },
+  "no_wake_maintenance1": {
+   "objective": 1.0,
+   "barrier": 0.0,
+   "dorm_maintenance": 1.0,
+   "exit_p_multiplier": 1.0,
+   "col_accept": 0.65,
+   "shed_mult": 1.0,
+   "seed_threshold": 0.15,
+   "organ_perm_scale": 1.0,
+   "omega_hold_over_J": 0.0,
+   "cut_establish": 0.0,
+   "cut_exit0": 0.0,
+   "cut_maintenance1": 1.0,
+   "cut_accept0": 0.0,
+   "cut_shed0": 0.0,
+   "cut_seed": 0.0,
+   "closed_loop": 0.0,
+   "static_weave": 0.0
+  },
+  "accept0": {
+   "objective": 1.0,
+   "barrier": 0.0,
+   "dorm_maintenance": 0.0,
+   "exit_p_multiplier": 1.0,
+   "col_accept": 0.0,
+   "shed_mult": 1.0,
+   "seed_threshold": 0.15,
+   "organ_perm_scale": 1.0,
+   "omega_hold_over_J": 0.0,
+   "cut_establish": 0.0,
+   "cut_exit0": 0.0,
+   "cut_maintenance1": 0.0,
+   "cut_accept0": 1.0,
+   "cut_shed0": 0.0,
+   "cut_seed": 0.0,
+   "closed_loop": 0.0,
+   "static_weave": 0.0
+  },
+  "shed0": {
+   "objective": 1.0,
+   "barrier": 0.0,
+   "dorm_maintenance": 0.0,
+   "exit_p_multiplier": 1.0,
+   "col_accept": 0.65,
+   "shed_mult": 0.0,
+   "seed_threshold": 0.15,
+   "organ_perm_scale": 1.0,
+   "omega_hold_over_J": 0.0,
+   "cut_establish": 0.0,
+   "cut_exit0": 0.0,
+   "cut_maintenance1": 0.0,
+   "cut_accept0": 0.0,
+   "cut_shed0": 1.0,
+   "cut_seed": 0.0,
+   "closed_loop": 0.0,
+   "static_weave": 0.0
+  },
+  "seed_block": {
+   "objective": 0.8235294117647058,
+   "barrier": 0.0,
+   "dorm_maintenance": 0.0,
+   "exit_p_multiplier": 1.0,
+   "col_accept": 0.65,
+   "shed_mult": 1.0,
+   "seed_threshold": 0.85,
+   "organ_perm_scale": 1.0,
+   "omega_hold_over_J": 0.0,
+   "cut_establish": 0.0,
+   "cut_exit0": 0.0,
+   "cut_maintenance1": 0.0,
+   "cut_accept0": 0.0,
+   "cut_shed0": 0.0,
+   "cut_seed": 1.0,
+   "closed_loop": 0.0,
+   "static_weave": 0.0
+  },
+  "closed_loop": {
+   "objective": 1.45,
+   "barrier": 0.0,
+   "dorm_maintenance": 0.0,
+   "exit_p_multiplier": 1.0,
+   "col_accept": 0.65,
+   "shed_mult": 1.0,
+   "seed_threshold": 0.15,
+   "organ_perm_scale": 1.0,
+   "omega_hold_over_J": 9.0,
+   "cut_establish": 0.0,
+   "cut_exit0": 0.0,
+   "cut_maintenance1": 0.0,
+   "cut_accept0": 0.0,
+   "cut_shed0": 0.0,
+   "cut_seed": 0.0,
+   "closed_loop": 1.0,
+   "static_weave": 0.0
+  },
+  "static_weave": {
+   "objective": 5.0,
+   "barrier": 0.0,
+   "dorm_maintenance": 0.0,
+   "exit_p_multiplier": 1.0,
+   "col_accept": 0.65,
+   "shed_mult": 1.0,
+   "seed_threshold": 0.15,
+   "organ_perm_scale": 1.0,
+   "omega_hold_over_J": 0.0,
+   "cut_establish": 0.0,
+   "cut_exit0": 0.0,
+   "cut_maintenance1": 0.0,
+   "cut_accept0": 0.0,
+   "cut_shed0": 0.0,
+   "cut_seed": 0.0,
+   "closed_loop": 0.0,
+   "static_weave": 1.0
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "stress": {
+  "exit_p": 0.1,
+  "col_accept": 1.0,
+  "col_threshold_pref": 0.0,
+  "col_threshold_other": 0.0,
+  "native.hop_from_frustrated": 1.0,
+  "native.repair_rate": 0.5
+ },
+ "arms": [
+  {
+   "name": "S1_static_rim_weave",
+   "group": "static",
+   "n": 2000,
+   "P": {
+    "native.static_weave": "rim",
+    "native.bowl_depth": 0.0,
+    "native.hop_from_frustrated": 0.0,
+    "native.repair_rate": 0.0,
+    "native.adapt_or_die": false
+   }
+  },
+  {
+   "name": "S1s_static_rim_weave_stress",
+   "group": "static",
+   "n": 1000,
+   "P": {
+    "native.static_weave": "rim",
+    "native.bowl_depth": 0.0,
+    "native.hop_from_frustrated": 0.0,
+    "native.repair_rate": 0.0,
+    "native.adapt_or_die": false
+   },
+   "stress": true
+  },
+  {
+   "name": "S1x_rim_weave_reopen_bowl0.5",
+   "group": "static_ablation",
+   "n": 500,
+   "P": {
+    "native.static_weave": "rim",
+    "native.bowl_depth": 0.5,
+    "native.hop_from_frustrated": 0.0,
+    "native.repair_rate": 0.0,
+    "native.adapt_or_die": false
+   },
+   "stress": true
+  },
+  {
+   "name": "S1x_rim_weave_reopen_hop0.2",
+   "group": "static_ablation",
+   "n": 500,
+   "P": {
+    "native.static_weave": "rim",
+    "native.bowl_depth": 0.0,
+    "native.hop_from_frustrated": 0.2,
+    "native.repair_rate": 0.0,
+    "native.adapt_or_die": false
+   },
+   "stress": true
+  },
+  {
+   "name": "S1x_rim_weave_reopen_repair0.08",
+   "group": "static_ablation",
+   "n": 500,
+   "P": {
+    "native.static_weave": "rim",
+    "native.bowl_depth": 0.0,
+    "native.hop_from_frustrated": 0.0,
+    "native.repair_rate": 0.08,
+    "native.adapt_or_die": false
+   },
+   "stress": true
+  },
+  {
+   "name": "S1x_rim_weave_reopen_adapt_on",
+   "group": "static_ablation",
+   "n": 500,
+   "P": {
+    "native.static_weave": "rim",
+    "native.bowl_depth": 0.0,
+    "native.hop_from_frustrated": 0.0,
+    "native.repair_rate": 0.0,
+    "native.adapt_or_die": true
+   },
+   "stress": true
+  },
+  {
+   "name": "S0_native_mesh_escapes_closed",
+   "group": "static_ablation",
+   "n": 500,
+   "P": {
+    "native.bowl_depth": 0.0,
+    "native.hop_from_frustrated": 0.0,
+    "native.repair_rate": 0.0,
+    "native.adapt_or_die": false
+   },
+   "stress": true
+  },
+  {
+   "name": "S2_closed_niche_degenerate",
+   "group": "static",
+   "n": 1000,
+   "P": {
+    "native.static_weave": "closed",
+    "native.repair_rate": 0.0
+   },
+   "stress": true
+  }
+ ]
+}

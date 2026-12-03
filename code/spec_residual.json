@@ -1,0 +1,156 @@
+{
+ "stress": {
+  "exit_p": 0.1,
+  "col_accept": 1.0,
+  "col_threshold_pref": 0.0,
+  "col_threshold_other": 0.0,
+  "native.hop_from_frustrated": 1.0,
+  "native.repair_rate": 0.5
+ },
+ "arms": [
+  {
+   "name": "R_closed_shed_0",
+   "group": "residual",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true
+   },
+   "lever": {
+    "shed_mult": 0.0
+   }
+  },
+  {
+   "name": "R_closed_clear_shed_0",
+   "group": "residual",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true
+   },
+   "lever": {
+    "shed_mult": 0.0,
+    "circ_clear_mult": 1.65,
+    "dorm_clear_mult": 20
+   }
+  },
+  {
+   "name": "R_closed_shed_0.002",
+   "group": "residual",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true
+   },
+   "lever": {
+    "shed_mult": 0.002
+   }
+  },
+  {
+   "name": "R_closed_clear_shed_0.002",
+   "group": "residual",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true
+   },
+   "lever": {
+    "shed_mult": 0.002,
+    "circ_clear_mult": 1.65,
+    "dorm_clear_mult": 20
+   }
+  },
+  {
+   "name": "R_closed_shed_0.005",
+   "group": "residual",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true
+   },
+   "lever": {
+    "shed_mult": 0.005
+   }
+  },
+  {
+   "name": "R_closed_clear_shed_0.005",
+   "group": "residual",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true
+   },
+   "lever": {
+    "shed_mult": 0.005,
+    "circ_clear_mult": 1.65,
+    "dorm_clear_mult": 20
+   }
+  },
+  {
+   "name": "R_closed_shed_0.01",
+   "group": "residual",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true
+   },
+   "lever": {
+    "shed_mult": 0.01
+   }
+  },
+  {
+   "name": "R_closed_clear_shed_0.01",
+   "group": "residual",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true
+   },
+   "lever": {
+    "shed_mult": 0.01,
+    "circ_clear_mult": 1.65,
+    "dorm_clear_mult": 20
+   }
+  },
+  {
+   "name": "R_closed_shed_0.02",
+   "group": "residual",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true
+   },
+   "lever": {
+    "shed_mult": 0.02
+   }
+  },
+  {
+   "name": "R_closed_clear_shed_0.02",
+   "group": "residual",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true
+   },
+   "lever": {
+    "shed_mult": 0.02,
+    "circ_clear_mult": 1.65,
+    "dorm_clear_mult": 20
+   }
+  },
+  {
+   "name": "R_closed_shed_0.05",
+   "group": "residual",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true
+   },
+   "lever": {
+    "shed_mult": 0.05
+   }
+  },
+  {
+   "name": "R_closed_clear_shed_0.05",
+   "group": "residual",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true
+   },
+   "lever": {
+    "shed_mult": 0.05,
+    "circ_clear_mult": 1.65,
+    "dorm_clear_mult": 20
+   }
+  }
+ ]
+}

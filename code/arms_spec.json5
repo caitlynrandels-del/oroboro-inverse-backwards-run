@@ -1,0 +1,13 @@
+// Forward-verification arms for the inverse run. Loose JSON on purpose: fixSyntax repairs the text, the redstone torch validates values.
+// P: dotted paths into params_inverse.json; lever: native lever dict; n: seeds per cancer.
+{
+  stress: {exit_p: 0.1, col_accept: 1.0, col_threshold_pref: 0.0, col_threshold_other: 0.0, "native.hop_from_frustrated": 1.0, "native.repair_rate": 0.5},
+  arms: [
+    {name: 'A0_native_baseline', group: 'main', n: 2000, P: {}},
+    {name: 'A1_Sstar_closed_loop', group: 'main', n: 2000, P: {"native.closed_loop": true}},
+    {name: 'A1p_Sstar_pinned_0.65', group: 'main', n: 2000, P: {"native.closed_loop": true, "native.pin_threshold": true}},
+    {name: 'A0s_stress_open_loop', group: 'main', n: 2000, P: {}, stress: true},
+    {name: 'A1s_Sstar_stress', group: 'main', n: 2000, P: {"native.closed_loop": true}, stress: true},
+    {name: 'A1x_Sstar_stress_shed_x3', group: 'main', n: 1000, P: {"native.closed_loop": true, shed_rate: 6.0, exit_p: 0.5}, stress: true},
+  ],
+}

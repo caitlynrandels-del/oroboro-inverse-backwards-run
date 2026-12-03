@@ -1,0 +1,206 @@
+{
+ "stress": {
+  "exit_p": 0.1,
+  "col_accept": 1.0,
+  "col_threshold_pref": 0.0,
+  "col_threshold_other": 0.0,
+  "native.hop_from_frustrated": 1.0,
+  "native.repair_rate": 0.5
+ },
+ "arms": [
+  {
+   "name": "L_stress_omega_0",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 0.0
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_1",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 0.999
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_2",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 1.998
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_3",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 2.997
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_4",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 3.996
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_5",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 4.995
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_6",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 5.994
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_7",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 6.993
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_8",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 7.992
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_8.5",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 8.4915
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_8.9",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 8.8911
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_9",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 8.991
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_10",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 9.99
+   },
+   "stress": true
+  },
+  {
+   "name": "L_stress_omega_14.014",
+   "group": "ladder_stress",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 13.999986
+   },
+   "stress": true
+  },
+  {
+   "name": "L_native_omega_0",
+   "group": "ladder_native",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 0.0
+   }
+  },
+  {
+   "name": "L_native_omega_2",
+   "group": "ladder_native",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 1.998
+   }
+  },
+  {
+   "name": "L_native_omega_4",
+   "group": "ladder_native",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 3.996
+   }
+  },
+  {
+   "name": "L_native_omega_6",
+   "group": "ladder_native",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 5.994
+   }
+  },
+  {
+   "name": "L_native_omega_8",
+   "group": "ladder_native",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 7.992
+   }
+  },
+  {
+   "name": "L_native_omega_9",
+   "group": "ladder_native",
+   "n": 500,
+   "P": {
+    "native.closed_loop": true,
+    "levy_weights.hold": 8.991
+   }
+  }
+ ]
+}

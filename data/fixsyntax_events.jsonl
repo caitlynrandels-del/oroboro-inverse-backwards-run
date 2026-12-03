@@ -1,0 +1,15 @@
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "strict JSON parse failed -> text repair", "path": "arms_spec.json5", "detail": "Expecting value: line 1 column 1 (char 0)"}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "strip // comments", "path": "arms_spec.json5"}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "single quotes -> double quotes", "path": "arms_spec.json5", "n": 12}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "trailing commas removed", "path": "arms_spec.json5", "n": 2}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "bare keys quoted", "path": "arms_spec.json5"}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "strict JSON parse failed -> text repair", "path": "arms_spec.json5", "detail": "Expecting value: line 1 column 1 (char 0)"}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "strip // comments", "path": "arms_spec.json5"}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "single quotes -> double quotes", "path": "arms_spec.json5", "n": 12}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "trailing commas removed", "path": "arms_spec.json5", "n": 2}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "bare keys quoted", "path": "arms_spec.json5"}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "strict JSON parse failed -> text repair", "path": "arms_spec.json5", "detail": "Expecting value: line 1 column 1 (char 0)"}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "strip // comments", "path": "arms_spec.json5"}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "single quotes -> double quotes", "path": "arms_spec.json5", "n": 12}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "trailing commas removed", "path": "arms_spec.json5", "n": 2}
+{"spec": "arms_spec.json5", "kind": "fixSyntax", "rule": "bare keys quoted", "path": "arms_spec.json5"}

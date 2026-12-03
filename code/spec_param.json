@@ -1,0 +1,150 @@
+{
+ "stress": {
+  "exit_p": 0.1,
+  "col_accept": 1.0,
+  "col_threshold_pref": 0.0,
+  "col_threshold_other": 0.0,
+  "native.hop_from_frustrated": 1.0,
+  "native.repair_rate": 0.5
+ },
+ "arms": [
+  {
+   "name": "B_barrier_0.55",
+   "group": "param",
+   "n": 2000,
+   "lever": {
+    "colonization_barrier": 0.55
+   }
+  },
+  {
+   "name": "Bp_barrier_0.55_probe",
+   "group": "param_tight",
+   "n": 1000,
+   "lever": {
+    "colonization_barrier": 0.55
+   },
+   "P": {
+    "exit_p": 0.1,
+    "col_accept": 1.0
+   }
+  },
+  {
+   "name": "Bp_barrier_0.53_probe",
+   "group": "param_tight",
+   "n": 1000,
+   "lever": {
+    "colonization_barrier": 0.53
+   },
+   "P": {
+    "exit_p": 0.1,
+    "col_accept": 1.0
+   }
+  },
+  {
+   "name": "Bp_barrier_0.50_probe",
+   "group": "param_tight",
+   "n": 1000,
+   "lever": {
+    "colonization_barrier": 0.5
+   },
+   "P": {
+    "exit_p": 0.1,
+    "col_accept": 1.0
+   }
+  },
+  {
+   "name": "B_wake_maintenance_1.0",
+   "group": "param",
+   "n": 2000,
+   "lever": {
+    "dorm_maintenance": 1.0
+   }
+  },
+  {
+   "name": "Bp_wake_maintenance_0.99_probe",
+   "group": "param_tight",
+   "n": 1000,
+   "lever": {
+    "dorm_maintenance": 0.99
+   },
+   "P": {
+    "exit_p": 0.1,
+    "col_accept": 1.0
+   }
+  },
+  {
+   "name": "B_exit_p_0",
+   "group": "param",
+   "n": 2000,
+   "P": {
+    "exit_p": 0.0
+   }
+  },
+  {
+   "name": "B_col_accept_0",
+   "group": "param",
+   "n": 2000,
+   "P": {
+    "col_accept": 0.0
+   }
+  },
+  {
+   "name": "B_organ_perm_scale_0.3529",
+   "group": "param",
+   "n": 2000,
+   "lever": {
+    "organ_perm_scale": 0.352941
+   }
+  },
+  {
+   "name": "Bp_organ_perm_scale_0.3529_probe",
+   "group": "param_tight",
+   "n": 1000,
+   "lever": {
+    "organ_perm_scale": 0.352941
+   },
+   "P": {
+    "exit_p": 0.1,
+    "col_accept": 1.0
+   }
+  },
+  {
+   "name": "Bp_organ_perm_scale_0.40_probe",
+   "group": "param_tight",
+   "n": 1000,
+   "lever": {
+    "organ_perm_scale": 0.4
+   },
+   "P": {
+    "exit_p": 0.1,
+    "col_accept": 1.0
+   }
+  },
+  {
+   "name": "D_shed_0",
+   "group": "degenerate",
+   "n": 2000,
+   "lever": {
+    "shed_mult": 0.0
+   }
+  },
+  {
+   "name": "D_seed_threshold_0.85",
+   "group": "degenerate",
+   "n": 1000,
+   "P": {
+    "seed_threshold": 0.85
+   }
+  },
+  {
+   "name": "Dp_seed_threshold_0.80_probe",
+   "group": "param_tight",
+   "n": 1000,
+   "P": {
+    "exit_p": 0.1,
+    "col_accept": 1.0,
+    "seed_threshold": 0.8
+   }
+  }
+ ]
+}
