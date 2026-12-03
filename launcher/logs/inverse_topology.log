@@ -1,0 +1,22 @@
+
+===== 2026-12-03 16:06:00 UTC python3 weave_solver.py (cwd /workspace/inverse-backwards-run/code)
+Prostate bone nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Prostate lung nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Prostate liver nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Prostate lymph nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+ER+ Breast bone nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+ER+ Breast lung nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+ER+ Breast liver nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+ER+ Breast brain nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Lung lung nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Lung bone nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Lung liver nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Lung brain nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Melanoma lung nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Melanoma skin nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Melanoma liver nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Melanoma brain nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Colorectal liver nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Colorectal lung nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Colorectal bone nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+Colorectal peritoneum nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48

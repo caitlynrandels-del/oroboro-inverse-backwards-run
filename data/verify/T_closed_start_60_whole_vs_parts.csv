@@ -1,0 +1,21 @@
+cancer,k,bit_identical,overt_whole,overt_parts,breach_whole,breach_parts,arm
+Prostate,0,True,0,0,0,0,T_closed_start_60
+Prostate,1,True,0,0,0,0,T_closed_start_60
+Prostate,2,True,0,0,0,0,T_closed_start_60
+Prostate,3,True,0,0,0,0,T_closed_start_60
+ER+ Breast,0,True,0,0,0,0,T_closed_start_60
+ER+ Breast,1,True,0,0,0,0,T_closed_start_60
+ER+ Breast,2,True,0,0,0,0,T_closed_start_60
+ER+ Breast,3,True,0,0,0,0,T_closed_start_60
+Lung,0,True,0,0,0,0,T_closed_start_60
+Lung,1,True,0,0,0,0,T_closed_start_60
+Lung,2,True,0,0,0,0,T_closed_start_60
+Lung,3,True,0,0,0,0,T_closed_start_60
+Melanoma,0,True,0,0,0,0,T_closed_start_60
+Melanoma,1,True,0,0,0,0,T_closed_start_60
+Melanoma,2,True,0,0,0,0,T_closed_start_60
+Melanoma,3,True,0,0,0,0,T_closed_start_60
+Colorectal,0,True,0,0,0,0,T_closed_start_60
+Colorectal,1,True,0,0,0,0,T_closed_start_60
+Colorectal,2,True,0,0,0,0,T_closed_start_60
+Colorectal,3,True,0,0,0,0,T_closed_start_60

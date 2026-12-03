@@ -1,0 +1,21 @@
+cancer,k,bit_identical,overt_whole,overt_parts,breach_whole,breach_parts,arm
+Prostate,0,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Prostate,1,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Prostate,2,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Prostate,3,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+ER+ Breast,0,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+ER+ Breast,1,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+ER+ Breast,2,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+ER+ Breast,3,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Lung,0,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Lung,1,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Lung,2,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Lung,3,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Melanoma,0,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Melanoma,1,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Melanoma,2,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Melanoma,3,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Colorectal,0,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Colorectal,1,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Colorectal,2,True,0,0,0,0,Dp_seed_threshold_0.80_probe
+Colorectal,3,True,0,0,0,0,Dp_seed_threshold_0.80_probe

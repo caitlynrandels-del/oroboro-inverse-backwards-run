@@ -1,0 +1,150 @@
+
+===== 2026-12-03 10:06:39 CST python3 verify_forward.py arms_spec.json5 spec_ladder.json spec_static.json spec_param.json spec_residual.json spec_timing.json (cwd /workspace/inverse-backwards-run/code)
+spec arms_spec.json5: 6 arms, 5 fixSyntax events
+DONE A0_native_baseline: runs 10000 p_col 0.0942 [0.0885,0.1001] overt 0.102 dorm 6.46 RF 0.0002 breaches 1849 cl_after 0 ok True/True w-v-p identical 20/20 (46s)
+DONE A1_Sstar_closed_loop: runs 10000 p_col 0.0000 [0.0000,0.0004] overt 0.000 dorm 6.54 RF 0.0002 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (81s)
+DONE A1p_Sstar_pinned_0.65: runs 10000 p_col 0.0000 [0.0000,0.0004] overt 0.000 dorm 10.59 RF 0.0000 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (87s)
+DONE A0s_stress_open_loop: runs 10000 p_col 0.9239 [0.9185,0.9290] overt 2.956 dorm 4.62 RF 0.0002 breaches 29563 cl_after 0 ok True/True w-v-p identical 20/20 (44s)
+DONE A1s_Sstar_stress: runs 10000 p_col 0.0000 [0.0000,0.0004] overt 0.000 dorm 6.57 RF 0.0002 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (83s)
+DONE A1x_Sstar_stress_shed_x3: runs 5000 p_col 0.0000 [0.0000,0.0007] overt 0.000 dorm 22.30 RF 0.0000 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (70s)
+spec spec_ladder.json: 20 arms, 0 fixSyntax events
+DONE L_stress_omega_0: runs 2500 p_col 0.9084 [0.8964,0.9194] overt 2.846 dorm 4.65 RF 0.0004 breaches 7116 cl_after 830856 ok True/True w-v-p identical 20/20 (20s)
+DONE L_stress_omega_1: runs 2500 p_col 0.8496 [0.8350,0.8634] overt 2.438 dorm 4.87 RF 0.0004 breaches 6095 cl_after 658517 ok True/True w-v-p identical 20/20 (21s)
+DONE L_stress_omega_2: runs 2500 p_col 0.4160 [0.3966,0.4356] overt 0.712 dorm 5.99 RF 0.0004 breaches 1779 cl_after 49728 ok True/True w-v-p identical 20/20 (24s)
+DONE L_stress_omega_3: runs 2500 p_col 0.1192 [0.1068,0.1325] overt 0.174 dorm 6.37 RF 0.0004 breaches 434 cl_after 10436 ok True/True w-v-p identical 19/20 (22s)
+DONE L_stress_omega_4: runs 2500 p_col 0.0300 [0.0237,0.0375] overt 0.040 dorm 6.48 RF 0.0004 breaches 100 cl_after 2405 ok True/True w-v-p identical 19/20 (22s)
+DONE L_stress_omega_5: runs 2500 p_col 0.0068 [0.0040,0.0109] overt 0.008 dorm 6.51 RF 0.0004 breaches 21 cl_after 647 ok True/True w-v-p identical 20/20 (23s)
+DONE L_stress_omega_6: runs 2500 p_col 0.0016 [0.0004,0.0041] overt 0.003 dorm 6.51 RF 0.0004 breaches 7 cl_after 146 ok True/True w-v-p identical 20/20 (22s)
+DONE L_stress_omega_7: runs 2500 p_col 0.0008 [0.0001,0.0029] overt 0.002 dorm 6.51 RF 0.0004 breaches 5 cl_after 34 ok True/True w-v-p identical 20/20 (21s)
+DONE L_stress_omega_8: runs 2500 p_col 0.0004 [0.0000,0.0022] overt 0.000 dorm 6.51 RF 0.0004 breaches 1 cl_after 6 ok True/True w-v-p identical 20/20 (22s)
+DONE L_stress_omega_8.5: runs 2500 p_col 0.0004 [0.0000,0.0022] overt 0.000 dorm 6.51 RF 0.0004 breaches 1 cl_after 6 ok True/True w-v-p identical 20/20 (22s)
+DONE L_stress_omega_8.9: runs 2500 p_col 0.0004 [0.0000,0.0022] overt 0.000 dorm 6.51 RF 0.0004 breaches 1 cl_after 6 ok True/True w-v-p identical 20/20 (21s)
+DONE L_stress_omega_9: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 6.51 RF 0.0004 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (21s)
+DONE L_stress_omega_10: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 6.51 RF 0.0004 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (21s)
+DONE L_stress_omega_14.014: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 6.51 RF 0.0004 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (21s)
+DONE L_native_omega_0: runs 2500 p_col 0.1028 [0.0912,0.1154] overt 0.113 dorm 6.41 RF 0.0004 breaches 478 cl_after 895228 ok True/True w-v-p identical 20/20 (21s)
+DONE L_native_omega_2: runs 2500 p_col 0.0124 [0.0084,0.0176] overt 0.012 dorm 6.48 RF 0.0004 breaches 43 cl_after 45375 ok True/True w-v-p identical 20/20 (21s)
+DONE L_native_omega_4: runs 2500 p_col 0.0008 [0.0001,0.0029] overt 0.001 dorm 6.49 RF 0.0004 breaches 3 cl_after 2307 ok True/True w-v-p identical 20/20 (20s)
+DONE L_native_omega_6: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 6.49 RF 0.0004 breaches 0 cl_after 129 ok True/True w-v-p identical 20/20 (21s)
+DONE L_native_omega_8: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 6.49 RF 0.0004 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (21s)
+DONE L_native_omega_9: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 6.49 RF 0.0004 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (21s)
+spec spec_static.json: 8 arms, 0 fixSyntax events
+DONE S1_static_rim_weave: runs 10000 p_col 0.0000 [0.0000,0.0004] overt 0.000 dorm 6.54 RF 0.0002 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (43s)
+DONE S1s_static_rim_weave_stress: runs 5000 p_col 0.0000 [0.0000,0.0007] overt 0.000 dorm 6.58 RF 0.0002 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (21s)
+DONE S1x_rim_weave_reopen_bowl0.5: runs 2500 p_col 0.7292 [0.7113,0.7465] overt 1.433 dorm 5.55 RF 0.0004 breaches 3583 cl_after 0 ok True/True w-v-p identical 20/20 (11s)
+DONE S1x_rim_weave_reopen_hop0.2: runs 2500 p_col 0.5624 [0.5427,0.5820] overt 0.943 dorm 5.84 RF 0.0004 breaches 2357 cl_after 0 ok True/True w-v-p identical 20/20 (11s)
+DONE S1x_rim_weave_reopen_repair0.08: runs 2500 p_col 0.5460 [0.5262,0.5657] overt 1.075 dorm 5.71 RF 0.0004 breaches 2687 cl_after 0 ok True/True w-v-p identical 20/20 (12s)
+DONE S1x_rim_weave_reopen_adapt_on: runs 2500 p_col 0.4684 [0.4487,0.4882] overt 0.718 dorm 6.01 RF 0.0004 breaches 1794 cl_after 0 ok True/True w-v-p identical 20/20 (12s)
+DONE S0_native_mesh_escapes_closed: runs 2500 p_col 0.4872 [0.4674,0.5070] overt 0.682 dorm 6.04 RF 0.0004 breaches 1706 cl_after 0 ok True/True w-v-p identical 20/20 (11s)
+DONE S2_closed_niche_degenerate: runs 5000 p_col 0.0000 [0.0000,0.0007] overt 0.000 dorm 33.07 RF 0.0000 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (26s)
+spec spec_param.json: 14 arms, 0 fixSyntax events
+DONE B_barrier_0.55: runs 10000 p_col 0.0000 [0.0000,0.0004] overt 0.000 dorm 6.54 RF 0.0002 breaches 1899 cl_after 0 ok True/True w-v-p identical 20/20 (41s)
+DONE Bp_barrier_0.55_probe: runs 5000 p_col 0.0000 [0.0000,0.0007] overt 0.000 dorm 6.58 RF 0.0002 breaches 24707 cl_after 0 ok True/True w-v-p identical 20/20 (22s)
+DONE Bp_barrier_0.53_probe: runs 5000 p_col 0.0050 [0.0032,0.0074] overt 0.005 dorm 6.58 RF 0.0002 breaches 24662 cl_after 0 ok True/True w-v-p identical 20/20 (22s)
+DONE Bp_barrier_0.50_probe: runs 5000 p_col 0.0268 [0.0225,0.0317] overt 0.028 dorm 6.56 RF 0.0002 breaches 24357 cl_after 0 ok True/True w-v-p identical 20/20 (22s)
+DONE B_wake_maintenance_1.0: runs 10000 p_col 0.0000 [0.0000,0.0004] overt 0.000 dorm 6.54 RF 0.0002 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (42s)
+DONE Bp_wake_maintenance_0.99_probe: runs 5000 p_col 0.0150 [0.0118,0.0188] overt 0.015 dorm 6.54 RF 0.0002 breaches 88 cl_after 0 ok True/True w-v-p identical 20/20 (22s)
+DONE B_exit_p_0: runs 10000 p_col 0.0000 [0.0000,0.0004] overt 0.000 dorm 6.54 RF 0.0002 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (42s)
+DONE B_col_accept_0: runs 10000 p_col 0.0000 [0.0000,0.0004] overt 0.000 dorm 6.54 RF 0.0002 breaches 1899 cl_after 0 ok True/True w-v-p identical 20/20 (98s)
+DONE B_organ_perm_scale_0.3529: runs 10000 p_col 0.0000 [0.0000,0.0004] overt 0.000 dorm 1.07 RF 0.0559 breaches 93 cl_after 0 ok True/True w-v-p identical 20/20 (31s)
+DONE Bp_organ_perm_scale_0.3529_probe: runs 5000 p_col 0.0000 [0.0000,0.0007] overt 0.000 dorm 1.05 RF 0.0584 breaches 997 cl_after 0 ok True/True w-v-p identical 20/20 (16s)
+DONE Bp_organ_perm_scale_0.40_probe: runs 5000 p_col 0.0260 [0.0218,0.0308] overt 0.027 dorm 1.47 RF 0.0334 breaches 1446 cl_after 0 ok True/True w-v-p identical 20/20 (16s)
+DONE D_shed_0: runs 10000 p_col 0.0000 [0.0000,0.0004] overt 0.000 dorm 0.00 RF 1.0000 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (13s)
+DONE D_seed_threshold_0.85: runs 5000 p_col 0.0000 [0.0000,0.0007] overt 0.000 dorm 0.00 RF 0.1394 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (13s)
+DONE Dp_seed_threshold_0.80_probe: runs 5000 p_col 0.0148 [0.0116,0.0185] overt 0.015 dorm 0.01 RF 0.1360 breaches 75 cl_after 0 ok True/True w-v-p identical 20/20 (13s)
+spec spec_residual.json: 12 arms, 0 fixSyntax events
+DONE R_closed_shed_0: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 0.00 RF 1.0000 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (5s)
+DONE R_closed_clear_shed_0: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 0.00 RF 1.0000 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (5s)
+DONE R_closed_shed_0.002: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 0.01 RF 0.9876 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (6s)
+DONE R_closed_clear_shed_0.002: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 0.00 RF 0.9988 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (6s)
+DONE R_closed_shed_0.005: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 0.02 RF 0.9712 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (6s)
+DONE R_closed_clear_shed_0.005: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 0.00 RF 0.9964 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (5s)
+DONE R_closed_shed_0.01: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 0.05 RF 0.9444 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (6s)
+DONE R_closed_clear_shed_0.01: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 0.00 RF 0.9932 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (6s)
+DONE R_closed_shed_0.02: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 0.06 RF 0.9216 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (6s)
+DONE R_closed_clear_shed_0.02: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 0.00 RF 0.9892 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (6s)
+DONE R_closed_shed_0.05: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 0.10 RF 0.8700 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (6s)
+DONE R_closed_clear_shed_0.05: runs 2500 p_col 0.0000 [0.0000,0.0015] overt 0.000 dorm 0.00 RF 0.9780 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (6s)
+spec spec_timing.json: 5 arms, 0 fixSyntax events
+DONE T_closed_start_2: runs 5000 p_col 0.0000 [0.0000,0.0007] overt 0.000 dorm 6.55 RF 0.0002 breaches 0 cl_after 9 ok True/True w-v-p identical 20/20 (37s)
+DONE T_closed_start_12: runs 5000 p_col 0.0010 [0.0003,0.0023] overt 0.001 dorm 6.55 RF 0.0002 breaches 9 cl_after 116 ok True/True w-v-p identical 20/20 (36s)
+DONE T_closed_start_60: runs 5000 p_col 0.0242 [0.0201,0.0288] overt 0.024 dorm 6.53 RF 0.0002 breaches 225 cl_after 473 ok True/True w-v-p identical 20/20 (30s)
+DONE T_closed_start_108: runs 5000 p_col 0.0754 [0.0682,0.0831] overt 0.081 dorm 6.49 RF 0.0002 breaches 722 cl_after 752 ok True/True w-v-p identical 20/20 (23s)
+DONE Ts_closed_start_60_stress: runs 2500 p_col 0.5888 [0.5692,0.6082] overt 0.960 dorm 6.06 RF 0.0004 breaches 2401 cl_after 285 ok True/True w-v-p identical 20/20 (18s)
+
+===== 2026-12-03 10:35:56 CST python3 verify_forward.py arms_spec.json5 spec_ladder.json spec_static.json spec_param.json spec_residual.json spec_timing.json spec_levy.json (cwd /workspace/inverse-backwards-run/code)
+spec arms_spec.json5: 6 arms, 5 fixSyntax events
+skip (exists) A0_native_baseline
+skip (exists) A1_Sstar_closed_loop
+skip (exists) A1p_Sstar_pinned_0.65
+skip (exists) A0s_stress_open_loop
+skip (exists) A1s_Sstar_stress
+skip (exists) A1x_Sstar_stress_shed_x3
+spec spec_ladder.json: 20 arms, 0 fixSyntax events
+skip (exists) L_stress_omega_0
+skip (exists) L_stress_omega_1
+skip (exists) L_stress_omega_2
+skip (exists) L_stress_omega_3
+skip (exists) L_stress_omega_4
+skip (exists) L_stress_omega_5
+skip (exists) L_stress_omega_6
+skip (exists) L_stress_omega_7
+skip (exists) L_stress_omega_8
+skip (exists) L_stress_omega_8.5
+skip (exists) L_stress_omega_8.9
+skip (exists) L_stress_omega_9
+skip (exists) L_stress_omega_10
+skip (exists) L_stress_omega_14.014
+skip (exists) L_native_omega_0
+skip (exists) L_native_omega_2
+skip (exists) L_native_omega_4
+skip (exists) L_native_omega_6
+skip (exists) L_native_omega_8
+skip (exists) L_native_omega_9
+spec spec_static.json: 8 arms, 0 fixSyntax events
+skip (exists) S1_static_rim_weave
+skip (exists) S1s_static_rim_weave_stress
+skip (exists) S1x_rim_weave_reopen_bowl0.5
+skip (exists) S1x_rim_weave_reopen_hop0.2
+skip (exists) S1x_rim_weave_reopen_repair0.08
+skip (exists) S1x_rim_weave_reopen_adapt_on
+skip (exists) S0_native_mesh_escapes_closed
+skip (exists) S2_closed_niche_degenerate
+spec spec_param.json: 14 arms, 0 fixSyntax events
+skip (exists) B_barrier_0.55
+skip (exists) Bp_barrier_0.55_probe
+skip (exists) Bp_barrier_0.53_probe
+skip (exists) Bp_barrier_0.50_probe
+skip (exists) B_wake_maintenance_1.0
+skip (exists) Bp_wake_maintenance_0.99_probe
+skip (exists) B_exit_p_0
+skip (exists) B_col_accept_0
+skip (exists) B_organ_perm_scale_0.3529
+skip (exists) Bp_organ_perm_scale_0.3529_probe
+skip (exists) Bp_organ_perm_scale_0.40_probe
+skip (exists) D_shed_0
+skip (exists) D_seed_threshold_0.85
+skip (exists) Dp_seed_threshold_0.80_probe
+spec spec_residual.json: 12 arms, 0 fixSyntax events
+skip (exists) R_closed_shed_0
+skip (exists) R_closed_clear_shed_0
+skip (exists) R_closed_shed_0.002
+skip (exists) R_closed_clear_shed_0.002
+skip (exists) R_closed_shed_0.005
+skip (exists) R_closed_clear_shed_0.005
+skip (exists) R_closed_shed_0.01
+skip (exists) R_closed_clear_shed_0.01
+skip (exists) R_closed_shed_0.02
+skip (exists) R_closed_clear_shed_0.02
+skip (exists) R_closed_shed_0.05
+skip (exists) R_closed_clear_shed_0.05
+spec spec_timing.json: 5 arms, 0 fixSyntax events
+skip (exists) T_closed_start_2
+skip (exists) T_closed_start_12
+skip (exists) T_closed_start_60
+skip (exists) T_closed_start_108
+skip (exists) Ts_closed_start_60_stress
+spec spec_levy.json: 3 arms, 0 fixSyntax events
+DONE A1w_Sstar_native_levy_weights_0: runs 5000 p_col 0.0000 [0.0000,0.0007] overt 0.000 dorm 10.62 RF 0.0000 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (41s)
+DONE A1ws_Sstar_stress_native_levy_weights_0: runs 5000 p_col 0.0000 [0.0000,0.0007] overt 0.000 dorm 10.62 RF 0.0000 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (46s)
+DONE A0w_open_native_levy_weights_0: runs 5000 p_col 0.1814 [0.1708,0.1924] overt 0.206 dorm 10.46 RF 0.0000 breaches 1959 cl_after 0 ok True/True w-v-p identical 20/20 (23s)

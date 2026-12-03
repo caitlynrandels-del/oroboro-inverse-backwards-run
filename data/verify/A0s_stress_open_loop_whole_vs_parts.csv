@@ -1,0 +1,21 @@
+cancer,k,bit_identical,overt_whole,overt_parts,breach_whole,breach_parts,arm
+Prostate,0,True,9,9,9,9,A0s_stress_open_loop
+Prostate,1,True,5,5,5,5,A0s_stress_open_loop
+Prostate,2,True,1,1,1,1,A0s_stress_open_loop
+Prostate,3,True,1,1,1,1,A0s_stress_open_loop
+ER+ Breast,0,True,2,2,2,2,A0s_stress_open_loop
+ER+ Breast,1,True,4,4,4,4,A0s_stress_open_loop
+ER+ Breast,2,True,2,2,2,2,A0s_stress_open_loop
+ER+ Breast,3,True,7,7,7,7,A0s_stress_open_loop
+Lung,0,True,1,1,1,1,A0s_stress_open_loop
+Lung,1,True,2,2,2,2,A0s_stress_open_loop
+Lung,2,True,1,1,1,1,A0s_stress_open_loop
+Lung,3,True,4,4,4,4,A0s_stress_open_loop
+Melanoma,0,True,5,5,5,5,A0s_stress_open_loop
+Melanoma,1,True,3,3,3,3,A0s_stress_open_loop
+Melanoma,2,True,2,2,2,2,A0s_stress_open_loop
+Melanoma,3,True,2,2,2,2,A0s_stress_open_loop
+Colorectal,0,True,0,0,0,0,A0s_stress_open_loop
+Colorectal,1,True,2,2,2,2,A0s_stress_open_loop
+Colorectal,2,True,1,1,1,1,A0s_stress_open_loop
+Colorectal,3,True,5,5,5,5,A0s_stress_open_loop

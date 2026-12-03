@@ -1,0 +1,7 @@
+arm,cancer,runs,p_colonized,p_col_lo,p_col_hi,overt_mean,dorm_mean,circ_mean,p_residual_free,p_rf_lo,p_rf_hi,p_eliminated,p_el_lo,p_el_hi,open_at_check_total,cl_breach_after_total,exit_mean,dorm_on_frustrated_mean,thr_min,thr_max,checks_all_ok,cl_checks_ok,group,spec
+A1ws_Sstar_stress_native_levy_weights_0,ALL,5000,0.0,0.0,0.000737503801108105,0.0,10.6226,2.2096,0.0,0.0,0.000737503801108105,0.0,0.0,0.000737503801108105,0,0,12.9236,10.6226,0.65,0.65,True,True,levy,spec_levy.json
+A1ws_Sstar_stress_native_levy_weights_0,Prostate,1000,0.0,0.0,0.003682083896865671,0.0,12.51,2.138,0.0,0.0,0.003682083896865671,0.0,0.0,0.003682083896865671,0,0,21.0,12.51,0.65,0.65,True,True,levy,spec_levy.json
+A1ws_Sstar_stress_native_levy_weights_0,ER+ Breast,1000,0.0,0.0,0.003682083896865671,0.0,10.197,2.23,0.0,0.0,0.003682083896865671,0.0,0.0,0.003682083896865671,0,0,11.621,10.197,0.65,0.65,True,True,levy,spec_levy.json
+A1ws_Sstar_stress_native_levy_weights_0,Lung,1000,0.0,0.0,0.003682083896865671,0.0,9.928,2.195,0.0,0.0,0.003682083896865671,0.0,0.0,0.003682083896865671,0,0,9.434,9.928,0.65,0.65,True,True,levy,spec_levy.json
+A1ws_Sstar_stress_native_levy_weights_0,Melanoma,1000,0.0,0.0,0.003682083896865671,0.0,9.569,2.257,0.0,0.0,0.003682083896865671,0.0,0.0,0.003682083896865671,0,0,8.783,9.569,0.65,0.65,True,True,levy,spec_levy.json
+A1ws_Sstar_stress_native_levy_weights_0,Colorectal,1000,0.0,0.0,0.003682083896865671,0.0,10.909,2.228,0.0,0.0,0.003682083896865671,0.0,0.0,0.003682083896865671,0,0,13.78,10.909,0.65,0.65,True,True,levy,spec_levy.json

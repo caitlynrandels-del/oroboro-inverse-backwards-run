@@ -1,0 +1,7 @@
+arm,cancer,runs,p_colonized,p_col_lo,p_col_hi,overt_mean,dorm_mean,circ_mean,p_residual_free,p_rf_lo,p_rf_hi,p_eliminated,p_el_lo,p_el_hi,open_at_check_total,cl_breach_after_total,exit_mean,dorm_on_frustrated_mean,thr_min,thr_max,checks_all_ok,cl_checks_ok,group,spec
+D_shed_0,ALL,10000,0.0,0.0,0.0003688199146187622,0.0,0.0,0.0,1.0,0.9996311800853812,1.0,1.0,0.9996311800853812,1.0,0,0,0.0,0.0,0.65,0.65,True,True,degenerate,spec_param.json
+D_shed_0,Prostate,2000,0.0,0.0,0.0018427397934059364,0.0,0.0,0.0,1.0,0.998157260206594,1.0,1.0,0.998157260206594,1.0,0,0,0.0,0.0,0.65,0.65,True,True,degenerate,spec_param.json
+D_shed_0,ER+ Breast,2000,0.0,0.0,0.0018427397934059364,0.0,0.0,0.0,1.0,0.998157260206594,1.0,1.0,0.998157260206594,1.0,0,0,0.0,0.0,0.65,0.65,True,True,degenerate,spec_param.json
+D_shed_0,Lung,2000,0.0,0.0,0.0018427397934059364,0.0,0.0,0.0,1.0,0.998157260206594,1.0,1.0,0.998157260206594,1.0,0,0,0.0,0.0,0.65,0.65,True,True,degenerate,spec_param.json
+D_shed_0,Melanoma,2000,0.0,0.0,0.0018427397934059364,0.0,0.0,0.0,1.0,0.998157260206594,1.0,1.0,0.998157260206594,1.0,0,0,0.0,0.0,0.65,0.65,True,True,degenerate,spec_param.json
+D_shed_0,Colorectal,2000,0.0,0.0,0.0018427397934059364,0.0,0.0,0.0,1.0,0.998157260206594,1.0,1.0,0.998157260206594,1.0,0,0,0.0,0.0,0.65,0.65,True,True,degenerate,spec_param.json

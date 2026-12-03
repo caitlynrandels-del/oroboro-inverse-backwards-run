@@ -1,0 +1,25 @@
+==> Python app
+    entry: /workspace/inverse-backwards-run/launcher/jobs/inverse/main.py
+==> running /workspace/inverse-backwards-run/launcher/jobs/inverse/main.py
+[oro-job inverse 2026-12-03 10:35:56 CST] stage verify: python3 verify_forward.py arms_spec.json5 spec_ladder.json spec_static.json spec_param.json spec_residual.json spec_timing.json spec_levy.json
+    spec arms_spec.json5: 6 arms, 5 fixSyntax events
+    spec spec_ladder.json: 20 arms, 0 fixSyntax events
+    spec spec_static.json: 8 arms, 0 fixSyntax events
+    spec spec_param.json: 14 arms, 0 fixSyntax events
+    spec spec_residual.json: 12 arms, 0 fixSyntax events
+    spec spec_timing.json: 5 arms, 0 fixSyntax events
+    spec spec_levy.json: 3 arms, 0 fixSyntax events
+    DONE A1w_Sstar_native_levy_weights_0: runs 5000 p_col 0.0000 [0.0000,0.0007] overt 0.000 dorm 10.62 RF 0.0000 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (41s)
+    DONE A1ws_Sstar_stress_native_levy_weights_0: runs 5000 p_col 0.0000 [0.0000,0.0007] overt 0.000 dorm 10.62 RF 0.0000 breaches 0 cl_after 0 ok True/True w-v-p identical 20/20 (46s)
+    DONE A0w_open_native_levy_weights_0: runs 5000 p_col 0.1814 [0.1708,0.1924] overt 0.206 dorm 10.46 RF 0.0000 breaches 1959 cl_after 0 ok True/True w-v-p identical 20/20 (23s)
+[oro-job inverse 2026-12-03 10:37:46 CST] stage verify ok (111 s)
+[oro-job inverse 2026-12-03 10:37:46 CST] stage backward: python3 backward_solver.py
+    written data/backward_solver_results.json, data/phase1_backward_sets.csv; W* omega 9.0
+[oro-job inverse 2026-12-03 10:37:47 CST] stage backward ok (1 s)
+[oro-job inverse 2026-12-03 10:37:47 CST] stage phase3: python3 phase3_monitor.py
+    written phase3 files
+[oro-job inverse 2026-12-03 10:38:05 CST] stage phase3 ok (18 s)
+[oro-job inverse 2026-12-03 10:38:05 CST] stage analyze: python3 analyze.py
+    written data/results_tables.json
+[oro-job inverse 2026-12-03 10:38:06 CST] stage analyze ok (0 s)
+[oro-job inverse 2026-12-03 10:38:06 CST] job finished

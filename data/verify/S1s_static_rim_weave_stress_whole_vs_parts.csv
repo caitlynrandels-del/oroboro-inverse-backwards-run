@@ -1,0 +1,21 @@
+cancer,k,bit_identical,overt_whole,overt_parts,breach_whole,breach_parts,arm
+Prostate,0,True,0,0,0,0,S1s_static_rim_weave_stress
+Prostate,1,True,0,0,0,0,S1s_static_rim_weave_stress
+Prostate,2,True,0,0,0,0,S1s_static_rim_weave_stress
+Prostate,3,True,0,0,0,0,S1s_static_rim_weave_stress
+ER+ Breast,0,True,0,0,0,0,S1s_static_rim_weave_stress
+ER+ Breast,1,True,0,0,0,0,S1s_static_rim_weave_stress
+ER+ Breast,2,True,0,0,0,0,S1s_static_rim_weave_stress
+ER+ Breast,3,True,0,0,0,0,S1s_static_rim_weave_stress
+Lung,0,True,0,0,0,0,S1s_static_rim_weave_stress
+Lung,1,True,0,0,0,0,S1s_static_rim_weave_stress
+Lung,2,True,0,0,0,0,S1s_static_rim_weave_stress
+Lung,3,True,0,0,0,0,S1s_static_rim_weave_stress
+Melanoma,0,True,0,0,0,0,S1s_static_rim_weave_stress
+Melanoma,1,True,0,0,0,0,S1s_static_rim_weave_stress
+Melanoma,2,True,0,0,0,0,S1s_static_rim_weave_stress
+Melanoma,3,True,0,0,0,0,S1s_static_rim_weave_stress
+Colorectal,0,True,0,0,0,0,S1s_static_rim_weave_stress
+Colorectal,1,True,0,0,0,0,S1s_static_rim_weave_stress
+Colorectal,2,True,0,0,0,0,S1s_static_rim_weave_stress
+Colorectal,3,True,0,0,0,0,S1s_static_rim_weave_stress

@@ -1,0 +1,21 @@
+cancer,k,bit_identical,overt_whole,overt_parts,breach_whole,breach_parts,arm
+Prostate,0,True,0,0,0,0,S2_closed_niche_degenerate
+Prostate,1,True,0,0,0,0,S2_closed_niche_degenerate
+Prostate,2,True,0,0,0,0,S2_closed_niche_degenerate
+Prostate,3,True,0,0,0,0,S2_closed_niche_degenerate
+ER+ Breast,0,True,0,0,0,0,S2_closed_niche_degenerate
+ER+ Breast,1,True,0,0,0,0,S2_closed_niche_degenerate
+ER+ Breast,2,True,0,0,0,0,S2_closed_niche_degenerate
+ER+ Breast,3,True,0,0,0,0,S2_closed_niche_degenerate
+Lung,0,True,0,0,0,0,S2_closed_niche_degenerate
+Lung,1,True,0,0,0,0,S2_closed_niche_degenerate
+Lung,2,True,0,0,0,0,S2_closed_niche_degenerate
+Lung,3,True,0,0,0,0,S2_closed_niche_degenerate
+Melanoma,0,True,0,0,0,0,S2_closed_niche_degenerate
+Melanoma,1,True,0,0,0,0,S2_closed_niche_degenerate
+Melanoma,2,True,0,0,0,0,S2_closed_niche_degenerate
+Melanoma,3,True,0,0,0,0,S2_closed_niche_degenerate
+Colorectal,0,True,0,0,0,0,S2_closed_niche_degenerate
+Colorectal,1,True,0,0,0,0,S2_closed_niche_degenerate
+Colorectal,2,True,0,0,0,0,S2_closed_niche_degenerate
+Colorectal,3,True,0,0,0,0,S2_closed_niche_degenerate

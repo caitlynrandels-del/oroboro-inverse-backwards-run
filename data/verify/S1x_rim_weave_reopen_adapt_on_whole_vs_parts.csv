@@ -1,0 +1,21 @@
+cancer,k,bit_identical,overt_whole,overt_parts,breach_whole,breach_parts,arm
+Prostate,0,True,3,3,3,3,S1x_rim_weave_reopen_adapt_on
+Prostate,1,True,2,2,2,2,S1x_rim_weave_reopen_adapt_on
+Prostate,2,True,0,0,0,0,S1x_rim_weave_reopen_adapt_on
+Prostate,3,True,1,1,1,1,S1x_rim_weave_reopen_adapt_on
+ER+ Breast,0,True,1,1,1,1,S1x_rim_weave_reopen_adapt_on
+ER+ Breast,1,True,1,1,1,1,S1x_rim_weave_reopen_adapt_on
+ER+ Breast,2,True,0,0,0,0,S1x_rim_weave_reopen_adapt_on
+ER+ Breast,3,True,0,0,0,0,S1x_rim_weave_reopen_adapt_on
+Lung,0,True,1,1,1,1,S1x_rim_weave_reopen_adapt_on
+Lung,1,True,0,0,0,0,S1x_rim_weave_reopen_adapt_on
+Lung,2,True,0,0,0,0,S1x_rim_weave_reopen_adapt_on
+Lung,3,True,1,1,1,1,S1x_rim_weave_reopen_adapt_on
+Melanoma,0,True,0,0,0,0,S1x_rim_weave_reopen_adapt_on
+Melanoma,1,True,1,1,1,1,S1x_rim_weave_reopen_adapt_on
+Melanoma,2,True,0,0,0,0,S1x_rim_weave_reopen_adapt_on
+Melanoma,3,True,0,0,0,0,S1x_rim_weave_reopen_adapt_on
+Colorectal,0,True,0,0,0,0,S1x_rim_weave_reopen_adapt_on
+Colorectal,1,True,0,0,0,0,S1x_rim_weave_reopen_adapt_on
+Colorectal,2,True,0,0,0,0,S1x_rim_weave_reopen_adapt_on
+Colorectal,3,True,1,1,1,1,S1x_rim_weave_reopen_adapt_on

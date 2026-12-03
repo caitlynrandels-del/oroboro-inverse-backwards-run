@@ -1,0 +1,21 @@
+cancer,k,bit_identical,overt_whole,overt_parts,breach_whole,breach_parts,arm
+Prostate,0,True,0,0,17,17,Bp_barrier_0.53_probe
+Prostate,1,True,0,0,18,18,Bp_barrier_0.53_probe
+Prostate,2,True,0,0,1,1,Bp_barrier_0.53_probe
+Prostate,3,True,0,0,9,9,Bp_barrier_0.53_probe
+ER+ Breast,0,True,0,0,3,3,Bp_barrier_0.53_probe
+ER+ Breast,1,True,0,0,16,16,Bp_barrier_0.53_probe
+ER+ Breast,2,True,0,0,1,1,Bp_barrier_0.53_probe
+ER+ Breast,3,True,0,0,3,3,Bp_barrier_0.53_probe
+Lung,0,True,0,0,1,1,Bp_barrier_0.53_probe
+Lung,1,True,0,0,1,1,Bp_barrier_0.53_probe
+Lung,2,True,0,0,1,1,Bp_barrier_0.53_probe
+Lung,3,True,0,0,3,3,Bp_barrier_0.53_probe
+Melanoma,0,True,0,0,4,4,Bp_barrier_0.53_probe
+Melanoma,1,True,0,0,3,3,Bp_barrier_0.53_probe
+Melanoma,2,True,0,0,2,2,Bp_barrier_0.53_probe
+Melanoma,3,True,0,0,3,3,Bp_barrier_0.53_probe
+Colorectal,0,True,0,0,0,0,Bp_barrier_0.53_probe
+Colorectal,1,True,0,0,2,2,Bp_barrier_0.53_probe
+Colorectal,2,True,0,0,1,1,Bp_barrier_0.53_probe
+Colorectal,3,True,0,0,9,9,Bp_barrier_0.53_probe

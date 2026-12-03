@@ -1,0 +1,21 @@
+cancer,k,bit_identical,overt_whole,overt_parts,breach_whole,breach_parts,arm
+Prostate,0,True,0,0,0,0,L_stress_omega_8
+Prostate,1,True,0,0,0,0,L_stress_omega_8
+Prostate,2,True,0,0,0,0,L_stress_omega_8
+Prostate,3,True,0,0,0,0,L_stress_omega_8
+ER+ Breast,0,True,0,0,0,0,L_stress_omega_8
+ER+ Breast,1,True,0,0,0,0,L_stress_omega_8
+ER+ Breast,2,True,0,0,0,0,L_stress_omega_8
+ER+ Breast,3,True,0,0,0,0,L_stress_omega_8
+Lung,0,True,0,0,0,0,L_stress_omega_8
+Lung,1,True,0,0,0,0,L_stress_omega_8
+Lung,2,True,0,0,0,0,L_stress_omega_8
+Lung,3,True,0,0,0,0,L_stress_omega_8
+Melanoma,0,True,0,0,0,0,L_stress_omega_8
+Melanoma,1,True,0,0,0,0,L_stress_omega_8
+Melanoma,2,True,0,0,0,0,L_stress_omega_8
+Melanoma,3,True,0,0,0,0,L_stress_omega_8
+Colorectal,0,True,0,0,0,0,L_stress_omega_8
+Colorectal,1,True,0,0,0,0,L_stress_omega_8
+Colorectal,2,True,0,0,0,0,L_stress_omega_8
+Colorectal,3,True,0,0,0,0,L_stress_omega_8

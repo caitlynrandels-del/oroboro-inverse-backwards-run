@@ -1,0 +1,4347 @@
+{
+ "Prostate": {
+  "organs": [
+   "bone",
+   "lung",
+   "liver",
+   "lymph"
+  ],
+  "n_nodes": 49,
+  "n_edges": 89,
+  "n_frustrated_native": 32,
+  "per_organ": [
+   {
+    "organ": "bone",
+    "flippable_nodes": [
+     "organ:bone",
+     "hub:bone",
+     "hoop:bone:0",
+     "hoop:bone:1",
+     "hoop:bone:2",
+     "hoop:bone:3",
+     "hoop:bone:4",
+     "hoop:bone:5",
+     "hoop:bone:6",
+     "hoop:bone:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 9,
+      "a": "organ:bone",
+      "b": "hub:bone",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 10,
+      "a": "hub:bone",
+      "b": "hoop:bone:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 11,
+      "a": "hub:bone",
+      "b": "hoop:bone:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 12,
+      "a": "hub:bone",
+      "b": "hoop:bone:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 13,
+      "a": "hub:bone",
+      "b": "hoop:bone:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 14,
+      "a": "hub:bone",
+      "b": "hoop:bone:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 15,
+      "a": "hub:bone",
+      "b": "hoop:bone:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 16,
+      "a": "hub:bone",
+      "b": "hoop:bone:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 17,
+      "a": "hub:bone",
+      "b": "hoop:bone:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 18,
+      "a": "hoop:bone:0",
+      "b": "hoop:bone:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 19,
+      "a": "hoop:bone:1",
+      "b": "hoop:bone:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 20,
+      "a": "hoop:bone:2",
+      "b": "hoop:bone:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 21,
+      "a": "hoop:bone:3",
+      "b": "hoop:bone:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 22,
+      "a": "hoop:bone:4",
+      "b": "hoop:bone:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 23,
+      "a": "hoop:bone:5",
+      "b": "hoop:bone:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 24,
+      "a": "hoop:bone:6",
+      "b": "hoop:bone:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 25,
+      "a": "hoop:bone:7",
+      "b": "hoop:bone:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 26,
+      "a": "hub:bone",
+      "b": "circ0",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 27,
+      "a": "hoop:bone:0",
+      "b": "circ1",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 28,
+      "a": "circ0",
+      "b": "hoop:bone:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 1017,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     1021
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 508,
+     "occupied_mask": 32515,
+     "a": 18,
+     "tot_c": 9,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "lung",
+    "flippable_nodes": [
+     "organ:lung",
+     "hub:lung",
+     "hoop:lung:0",
+     "hoop:lung:1",
+     "hoop:lung:2",
+     "hoop:lung:3",
+     "hoop:lung:4",
+     "hoop:lung:5",
+     "hoop:lung:6",
+     "hoop:lung:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 29,
+      "a": "organ:lung",
+      "b": "hub:lung",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 30,
+      "a": "hub:lung",
+      "b": "hoop:lung:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 31,
+      "a": "hub:lung",
+      "b": "hoop:lung:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 32,
+      "a": "hub:lung",
+      "b": "hoop:lung:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 33,
+      "a": "hub:lung",
+      "b": "hoop:lung:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 34,
+      "a": "hub:lung",
+      "b": "hoop:lung:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 35,
+      "a": "hub:lung",
+      "b": "hoop:lung:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 36,
+      "a": "hub:lung",
+      "b": "hoop:lung:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 37,
+      "a": "hub:lung",
+      "b": "hoop:lung:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 38,
+      "a": "hoop:lung:0",
+      "b": "hoop:lung:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 39,
+      "a": "hoop:lung:1",
+      "b": "hoop:lung:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 40,
+      "a": "hoop:lung:2",
+      "b": "hoop:lung:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 41,
+      "a": "hoop:lung:3",
+      "b": "hoop:lung:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 42,
+      "a": "hoop:lung:4",
+      "b": "hoop:lung:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 43,
+      "a": "hoop:lung:5",
+      "b": "hoop:lung:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 44,
+      "a": "hoop:lung:6",
+      "b": "hoop:lung:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 45,
+      "a": "hoop:lung:7",
+      "b": "hoop:lung:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 46,
+      "a": "hub:lung",
+      "b": "circ1",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 47,
+      "a": "hoop:lung:0",
+      "b": "circ2",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 48,
+      "a": "circ1",
+      "b": "hoop:lung:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 6,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     2
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 6,
+     "occupied_mask": 64518,
+     "a": 17,
+     "tot_c": 8,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "liver",
+    "flippable_nodes": [
+     "organ:liver",
+     "hub:liver",
+     "hoop:liver:0",
+     "hoop:liver:1",
+     "hoop:liver:2",
+     "hoop:liver:3",
+     "hoop:liver:4",
+     "hoop:liver:5",
+     "hoop:liver:6",
+     "hoop:liver:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 49,
+      "a": "organ:liver",
+      "b": "hub:liver",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 50,
+      "a": "hub:liver",
+      "b": "hoop:liver:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 51,
+      "a": "hub:liver",
+      "b": "hoop:liver:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 52,
+      "a": "hub:liver",
+      "b": "hoop:liver:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 53,
+      "a": "hub:liver",
+      "b": "hoop:liver:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 54,
+      "a": "hub:liver",
+      "b": "hoop:liver:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 55,
+      "a": "hub:liver",
+      "b": "hoop:liver:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 56,
+      "a": "hub:liver",
+      "b": "hoop:liver:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 57,
+      "a": "hub:liver",
+      "b": "hoop:liver:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 58,
+      "a": "hoop:liver:0",
+      "b": "hoop:liver:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 59,
+      "a": "hoop:liver:1",
+      "b": "hoop:liver:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 60,
+      "a": "hoop:liver:2",
+      "b": "hoop:liver:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 61,
+      "a": "hoop:liver:3",
+      "b": "hoop:liver:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 62,
+      "a": "hoop:liver:4",
+      "b": "hoop:liver:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 63,
+      "a": "hoop:liver:5",
+      "b": "hoop:liver:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 64,
+      "a": "hoop:liver:6",
+      "b": "hoop:liver:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 65,
+      "a": "hoop:liver:7",
+      "b": "hoop:liver:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 66,
+      "a": "hub:liver",
+      "b": "circ2",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 67,
+      "a": "hoop:liver:0",
+      "b": "circ3",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 68,
+      "a": "circ2",
+      "b": "hoop:liver:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 1017,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     1021
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 508,
+     "occupied_mask": 32515,
+     "a": 18,
+     "tot_c": 9,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "lymph",
+    "flippable_nodes": [
+     "organ:lymph",
+     "hub:lymph",
+     "hoop:lymph:0",
+     "hoop:lymph:1",
+     "hoop:lymph:2",
+     "hoop:lymph:3",
+     "hoop:lymph:4",
+     "hoop:lymph:5",
+     "hoop:lymph:6",
+     "hoop:lymph:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 69,
+      "a": "organ:lymph",
+      "b": "hub:lymph",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 70,
+      "a": "hub:lymph",
+      "b": "hoop:lymph:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 71,
+      "a": "hub:lymph",
+      "b": "hoop:lymph:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 72,
+      "a": "hub:lymph",
+      "b": "hoop:lymph:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 73,
+      "a": "hub:lymph",
+      "b": "hoop:lymph:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 74,
+      "a": "hub:lymph",
+      "b": "hoop:lymph:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 75,
+      "a": "hub:lymph",
+      "b": "hoop:lymph:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 76,
+      "a": "hub:lymph",
+      "b": "hoop:lymph:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 77,
+      "a": "hub:lymph",
+      "b": "hoop:lymph:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 78,
+      "a": "hoop:lymph:0",
+      "b": "hoop:lymph:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 79,
+      "a": "hoop:lymph:1",
+      "b": "hoop:lymph:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 80,
+      "a": "hoop:lymph:2",
+      "b": "hoop:lymph:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 81,
+      "a": "hoop:lymph:3",
+      "b": "hoop:lymph:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 82,
+      "a": "hoop:lymph:4",
+      "b": "hoop:lymph:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 83,
+      "a": "hoop:lymph:5",
+      "b": "hoop:lymph:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 84,
+      "a": "hoop:lymph:6",
+      "b": "hoop:lymph:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 85,
+      "a": "hoop:lymph:7",
+      "b": "hoop:lymph:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 86,
+      "a": "hub:lymph",
+      "b": "circ3",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 87,
+      "a": "hoop:lymph:0",
+      "b": "circ4",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 88,
+      "a": "circ3",
+      "b": "hoop:lymph:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 6,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     2
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 6,
+     "occupied_mask": 64518,
+     "a": 17,
+     "tot_c": 8,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   }
+  ]
+ },
+ "ER+ Breast": {
+  "organs": [
+   "bone",
+   "lung",
+   "liver",
+   "brain"
+  ],
+  "n_nodes": 49,
+  "n_edges": 89,
+  "n_frustrated_native": 32,
+  "per_organ": [
+   {
+    "organ": "bone",
+    "flippable_nodes": [
+     "organ:bone",
+     "hub:bone",
+     "hoop:bone:0",
+     "hoop:bone:1",
+     "hoop:bone:2",
+     "hoop:bone:3",
+     "hoop:bone:4",
+     "hoop:bone:5",
+     "hoop:bone:6",
+     "hoop:bone:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 9,
+      "a": "organ:bone",
+      "b": "hub:bone",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 10,
+      "a": "hub:bone",
+      "b": "hoop:bone:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 11,
+      "a": "hub:bone",
+      "b": "hoop:bone:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 12,
+      "a": "hub:bone",
+      "b": "hoop:bone:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 13,
+      "a": "hub:bone",
+      "b": "hoop:bone:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 14,
+      "a": "hub:bone",
+      "b": "hoop:bone:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 15,
+      "a": "hub:bone",
+      "b": "hoop:bone:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 16,
+      "a": "hub:bone",
+      "b": "hoop:bone:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 17,
+      "a": "hub:bone",
+      "b": "hoop:bone:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 18,
+      "a": "hoop:bone:0",
+      "b": "hoop:bone:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 19,
+      "a": "hoop:bone:1",
+      "b": "hoop:bone:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 20,
+      "a": "hoop:bone:2",
+      "b": "hoop:bone:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 21,
+      "a": "hoop:bone:3",
+      "b": "hoop:bone:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 22,
+      "a": "hoop:bone:4",
+      "b": "hoop:bone:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 23,
+      "a": "hoop:bone:5",
+      "b": "hoop:bone:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 24,
+      "a": "hoop:bone:6",
+      "b": "hoop:bone:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 25,
+      "a": "hoop:bone:7",
+      "b": "hoop:bone:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 26,
+      "a": "hub:bone",
+      "b": "circ0",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 27,
+      "a": "hoop:bone:0",
+      "b": "circ1",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 28,
+      "a": "circ0",
+      "b": "hoop:bone:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 1017,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     1021
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 508,
+     "occupied_mask": 32515,
+     "a": 18,
+     "tot_c": 9,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "lung",
+    "flippable_nodes": [
+     "organ:lung",
+     "hub:lung",
+     "hoop:lung:0",
+     "hoop:lung:1",
+     "hoop:lung:2",
+     "hoop:lung:3",
+     "hoop:lung:4",
+     "hoop:lung:5",
+     "hoop:lung:6",
+     "hoop:lung:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 29,
+      "a": "organ:lung",
+      "b": "hub:lung",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 30,
+      "a": "hub:lung",
+      "b": "hoop:lung:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 31,
+      "a": "hub:lung",
+      "b": "hoop:lung:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 32,
+      "a": "hub:lung",
+      "b": "hoop:lung:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 33,
+      "a": "hub:lung",
+      "b": "hoop:lung:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 34,
+      "a": "hub:lung",
+      "b": "hoop:lung:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 35,
+      "a": "hub:lung",
+      "b": "hoop:lung:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 36,
+      "a": "hub:lung",
+      "b": "hoop:lung:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 37,
+      "a": "hub:lung",
+      "b": "hoop:lung:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 38,
+      "a": "hoop:lung:0",
+      "b": "hoop:lung:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 39,
+      "a": "hoop:lung:1",
+      "b": "hoop:lung:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 40,
+      "a": "hoop:lung:2",
+      "b": "hoop:lung:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 41,
+      "a": "hoop:lung:3",
+      "b": "hoop:lung:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 42,
+      "a": "hoop:lung:4",
+      "b": "hoop:lung:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 43,
+      "a": "hoop:lung:5",
+      "b": "hoop:lung:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 44,
+      "a": "hoop:lung:6",
+      "b": "hoop:lung:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 45,
+      "a": "hoop:lung:7",
+      "b": "hoop:lung:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 46,
+      "a": "hub:lung",
+      "b": "circ1",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 47,
+      "a": "hoop:lung:0",
+      "b": "circ2",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 48,
+      "a": "circ1",
+      "b": "hoop:lung:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 6,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     2
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 6,
+     "occupied_mask": 64518,
+     "a": 17,
+     "tot_c": 8,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "liver",
+    "flippable_nodes": [
+     "organ:liver",
+     "hub:liver",
+     "hoop:liver:0",
+     "hoop:liver:1",
+     "hoop:liver:2",
+     "hoop:liver:3",
+     "hoop:liver:4",
+     "hoop:liver:5",
+     "hoop:liver:6",
+     "hoop:liver:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 49,
+      "a": "organ:liver",
+      "b": "hub:liver",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 50,
+      "a": "hub:liver",
+      "b": "hoop:liver:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 51,
+      "a": "hub:liver",
+      "b": "hoop:liver:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 52,
+      "a": "hub:liver",
+      "b": "hoop:liver:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 53,
+      "a": "hub:liver",
+      "b": "hoop:liver:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 54,
+      "a": "hub:liver",
+      "b": "hoop:liver:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 55,
+      "a": "hub:liver",
+      "b": "hoop:liver:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 56,
+      "a": "hub:liver",
+      "b": "hoop:liver:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 57,
+      "a": "hub:liver",
+      "b": "hoop:liver:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 58,
+      "a": "hoop:liver:0",
+      "b": "hoop:liver:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 59,
+      "a": "hoop:liver:1",
+      "b": "hoop:liver:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 60,
+      "a": "hoop:liver:2",
+      "b": "hoop:liver:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 61,
+      "a": "hoop:liver:3",
+      "b": "hoop:liver:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 62,
+      "a": "hoop:liver:4",
+      "b": "hoop:liver:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 63,
+      "a": "hoop:liver:5",
+      "b": "hoop:liver:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 64,
+      "a": "hoop:liver:6",
+      "b": "hoop:liver:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 65,
+      "a": "hoop:liver:7",
+      "b": "hoop:liver:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 66,
+      "a": "hub:liver",
+      "b": "circ2",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 67,
+      "a": "hoop:liver:0",
+      "b": "circ3",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 68,
+      "a": "circ2",
+      "b": "hoop:liver:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 1017,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     1021
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 508,
+     "occupied_mask": 32515,
+     "a": 18,
+     "tot_c": 9,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "brain",
+    "flippable_nodes": [
+     "organ:brain",
+     "hub:brain",
+     "hoop:brain:0",
+     "hoop:brain:1",
+     "hoop:brain:2",
+     "hoop:brain:3",
+     "hoop:brain:4",
+     "hoop:brain:5",
+     "hoop:brain:6",
+     "hoop:brain:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 69,
+      "a": "organ:brain",
+      "b": "hub:brain",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 70,
+      "a": "hub:brain",
+      "b": "hoop:brain:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 71,
+      "a": "hub:brain",
+      "b": "hoop:brain:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 72,
+      "a": "hub:brain",
+      "b": "hoop:brain:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 73,
+      "a": "hub:brain",
+      "b": "hoop:brain:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 74,
+      "a": "hub:brain",
+      "b": "hoop:brain:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 75,
+      "a": "hub:brain",
+      "b": "hoop:brain:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 76,
+      "a": "hub:brain",
+      "b": "hoop:brain:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 77,
+      "a": "hub:brain",
+      "b": "hoop:brain:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 78,
+      "a": "hoop:brain:0",
+      "b": "hoop:brain:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 79,
+      "a": "hoop:brain:1",
+      "b": "hoop:brain:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 80,
+      "a": "hoop:brain:2",
+      "b": "hoop:brain:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 81,
+      "a": "hoop:brain:3",
+      "b": "hoop:brain:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 82,
+      "a": "hoop:brain:4",
+      "b": "hoop:brain:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 83,
+      "a": "hoop:brain:5",
+      "b": "hoop:brain:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 84,
+      "a": "hoop:brain:6",
+      "b": "hoop:brain:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 85,
+      "a": "hoop:brain:7",
+      "b": "hoop:brain:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 86,
+      "a": "hub:brain",
+      "b": "circ3",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 87,
+      "a": "hoop:brain:0",
+      "b": "circ4",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 88,
+      "a": "circ3",
+      "b": "hoop:brain:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 6,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     2
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 6,
+     "occupied_mask": 64518,
+     "a": 17,
+     "tot_c": 8,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   }
+  ]
+ },
+ "Lung": {
+  "organs": [
+   "lung",
+   "bone",
+   "liver",
+   "brain"
+  ],
+  "n_nodes": 49,
+  "n_edges": 89,
+  "n_frustrated_native": 32,
+  "per_organ": [
+   {
+    "organ": "lung",
+    "flippable_nodes": [
+     "organ:lung",
+     "hub:lung",
+     "hoop:lung:0",
+     "hoop:lung:1",
+     "hoop:lung:2",
+     "hoop:lung:3",
+     "hoop:lung:4",
+     "hoop:lung:5",
+     "hoop:lung:6",
+     "hoop:lung:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 9,
+      "a": "organ:lung",
+      "b": "hub:lung",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 10,
+      "a": "hub:lung",
+      "b": "hoop:lung:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 11,
+      "a": "hub:lung",
+      "b": "hoop:lung:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 12,
+      "a": "hub:lung",
+      "b": "hoop:lung:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 13,
+      "a": "hub:lung",
+      "b": "hoop:lung:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 14,
+      "a": "hub:lung",
+      "b": "hoop:lung:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 15,
+      "a": "hub:lung",
+      "b": "hoop:lung:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 16,
+      "a": "hub:lung",
+      "b": "hoop:lung:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 17,
+      "a": "hub:lung",
+      "b": "hoop:lung:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 18,
+      "a": "hoop:lung:0",
+      "b": "hoop:lung:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 19,
+      "a": "hoop:lung:1",
+      "b": "hoop:lung:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 20,
+      "a": "hoop:lung:2",
+      "b": "hoop:lung:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 21,
+      "a": "hoop:lung:3",
+      "b": "hoop:lung:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 22,
+      "a": "hoop:lung:4",
+      "b": "hoop:lung:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 23,
+      "a": "hoop:lung:5",
+      "b": "hoop:lung:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 24,
+      "a": "hoop:lung:6",
+      "b": "hoop:lung:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 25,
+      "a": "hoop:lung:7",
+      "b": "hoop:lung:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 26,
+      "a": "hub:lung",
+      "b": "circ0",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 27,
+      "a": "hoop:lung:0",
+      "b": "circ1",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 28,
+      "a": "circ0",
+      "b": "hoop:lung:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 1017,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     1021
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 508,
+     "occupied_mask": 32515,
+     "a": 18,
+     "tot_c": 9,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "bone",
+    "flippable_nodes": [
+     "organ:bone",
+     "hub:bone",
+     "hoop:bone:0",
+     "hoop:bone:1",
+     "hoop:bone:2",
+     "hoop:bone:3",
+     "hoop:bone:4",
+     "hoop:bone:5",
+     "hoop:bone:6",
+     "hoop:bone:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 29,
+      "a": "organ:bone",
+      "b": "hub:bone",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 30,
+      "a": "hub:bone",
+      "b": "hoop:bone:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 31,
+      "a": "hub:bone",
+      "b": "hoop:bone:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 32,
+      "a": "hub:bone",
+      "b": "hoop:bone:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 33,
+      "a": "hub:bone",
+      "b": "hoop:bone:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 34,
+      "a": "hub:bone",
+      "b": "hoop:bone:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 35,
+      "a": "hub:bone",
+      "b": "hoop:bone:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 36,
+      "a": "hub:bone",
+      "b": "hoop:bone:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 37,
+      "a": "hub:bone",
+      "b": "hoop:bone:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 38,
+      "a": "hoop:bone:0",
+      "b": "hoop:bone:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 39,
+      "a": "hoop:bone:1",
+      "b": "hoop:bone:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 40,
+      "a": "hoop:bone:2",
+      "b": "hoop:bone:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 41,
+      "a": "hoop:bone:3",
+      "b": "hoop:bone:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 42,
+      "a": "hoop:bone:4",
+      "b": "hoop:bone:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 43,
+      "a": "hoop:bone:5",
+      "b": "hoop:bone:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 44,
+      "a": "hoop:bone:6",
+      "b": "hoop:bone:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 45,
+      "a": "hoop:bone:7",
+      "b": "hoop:bone:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 46,
+      "a": "hub:bone",
+      "b": "circ1",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 47,
+      "a": "hoop:bone:0",
+      "b": "circ2",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 48,
+      "a": "circ1",
+      "b": "hoop:bone:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 6,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     2
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 6,
+     "occupied_mask": 64518,
+     "a": 17,
+     "tot_c": 8,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "liver",
+    "flippable_nodes": [
+     "organ:liver",
+     "hub:liver",
+     "hoop:liver:0",
+     "hoop:liver:1",
+     "hoop:liver:2",
+     "hoop:liver:3",
+     "hoop:liver:4",
+     "hoop:liver:5",
+     "hoop:liver:6",
+     "hoop:liver:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 49,
+      "a": "organ:liver",
+      "b": "hub:liver",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 50,
+      "a": "hub:liver",
+      "b": "hoop:liver:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 51,
+      "a": "hub:liver",
+      "b": "hoop:liver:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 52,
+      "a": "hub:liver",
+      "b": "hoop:liver:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 53,
+      "a": "hub:liver",
+      "b": "hoop:liver:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 54,
+      "a": "hub:liver",
+      "b": "hoop:liver:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 55,
+      "a": "hub:liver",
+      "b": "hoop:liver:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 56,
+      "a": "hub:liver",
+      "b": "hoop:liver:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 57,
+      "a": "hub:liver",
+      "b": "hoop:liver:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 58,
+      "a": "hoop:liver:0",
+      "b": "hoop:liver:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 59,
+      "a": "hoop:liver:1",
+      "b": "hoop:liver:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 60,
+      "a": "hoop:liver:2",
+      "b": "hoop:liver:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 61,
+      "a": "hoop:liver:3",
+      "b": "hoop:liver:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 62,
+      "a": "hoop:liver:4",
+      "b": "hoop:liver:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 63,
+      "a": "hoop:liver:5",
+      "b": "hoop:liver:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 64,
+      "a": "hoop:liver:6",
+      "b": "hoop:liver:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 65,
+      "a": "hoop:liver:7",
+      "b": "hoop:liver:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 66,
+      "a": "hub:liver",
+      "b": "circ2",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 67,
+      "a": "hoop:liver:0",
+      "b": "circ3",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 68,
+      "a": "circ2",
+      "b": "hoop:liver:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 1017,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     1021
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 508,
+     "occupied_mask": 32515,
+     "a": 18,
+     "tot_c": 9,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "brain",
+    "flippable_nodes": [
+     "organ:brain",
+     "hub:brain",
+     "hoop:brain:0",
+     "hoop:brain:1",
+     "hoop:brain:2",
+     "hoop:brain:3",
+     "hoop:brain:4",
+     "hoop:brain:5",
+     "hoop:brain:6",
+     "hoop:brain:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 69,
+      "a": "organ:brain",
+      "b": "hub:brain",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 70,
+      "a": "hub:brain",
+      "b": "hoop:brain:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 71,
+      "a": "hub:brain",
+      "b": "hoop:brain:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 72,
+      "a": "hub:brain",
+      "b": "hoop:brain:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 73,
+      "a": "hub:brain",
+      "b": "hoop:brain:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 74,
+      "a": "hub:brain",
+      "b": "hoop:brain:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 75,
+      "a": "hub:brain",
+      "b": "hoop:brain:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 76,
+      "a": "hub:brain",
+      "b": "hoop:brain:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 77,
+      "a": "hub:brain",
+      "b": "hoop:brain:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 78,
+      "a": "hoop:brain:0",
+      "b": "hoop:brain:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 79,
+      "a": "hoop:brain:1",
+      "b": "hoop:brain:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 80,
+      "a": "hoop:brain:2",
+      "b": "hoop:brain:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 81,
+      "a": "hoop:brain:3",
+      "b": "hoop:brain:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 82,
+      "a": "hoop:brain:4",
+      "b": "hoop:brain:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 83,
+      "a": "hoop:brain:5",
+      "b": "hoop:brain:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 84,
+      "a": "hoop:brain:6",
+      "b": "hoop:brain:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 85,
+      "a": "hoop:brain:7",
+      "b": "hoop:brain:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 86,
+      "a": "hub:brain",
+      "b": "circ3",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 87,
+      "a": "hoop:brain:0",
+      "b": "circ4",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 88,
+      "a": "circ3",
+      "b": "hoop:brain:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 6,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     2
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 6,
+     "occupied_mask": 64518,
+     "a": 17,
+     "tot_c": 8,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   }
+  ]
+ },
+ "Melanoma": {
+  "organs": [
+   "lung",
+   "skin",
+   "liver",
+   "brain"
+  ],
+  "n_nodes": 49,
+  "n_edges": 89,
+  "n_frustrated_native": 32,
+  "per_organ": [
+   {
+    "organ": "lung",
+    "flippable_nodes": [
+     "organ:lung",
+     "hub:lung",
+     "hoop:lung:0",
+     "hoop:lung:1",
+     "hoop:lung:2",
+     "hoop:lung:3",
+     "hoop:lung:4",
+     "hoop:lung:5",
+     "hoop:lung:6",
+     "hoop:lung:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 9,
+      "a": "organ:lung",
+      "b": "hub:lung",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 10,
+      "a": "hub:lung",
+      "b": "hoop:lung:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 11,
+      "a": "hub:lung",
+      "b": "hoop:lung:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 12,
+      "a": "hub:lung",
+      "b": "hoop:lung:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 13,
+      "a": "hub:lung",
+      "b": "hoop:lung:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 14,
+      "a": "hub:lung",
+      "b": "hoop:lung:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 15,
+      "a": "hub:lung",
+      "b": "hoop:lung:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 16,
+      "a": "hub:lung",
+      "b": "hoop:lung:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 17,
+      "a": "hub:lung",
+      "b": "hoop:lung:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 18,
+      "a": "hoop:lung:0",
+      "b": "hoop:lung:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 19,
+      "a": "hoop:lung:1",
+      "b": "hoop:lung:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 20,
+      "a": "hoop:lung:2",
+      "b": "hoop:lung:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 21,
+      "a": "hoop:lung:3",
+      "b": "hoop:lung:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 22,
+      "a": "hoop:lung:4",
+      "b": "hoop:lung:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 23,
+      "a": "hoop:lung:5",
+      "b": "hoop:lung:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 24,
+      "a": "hoop:lung:6",
+      "b": "hoop:lung:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 25,
+      "a": "hoop:lung:7",
+      "b": "hoop:lung:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 26,
+      "a": "hub:lung",
+      "b": "circ0",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 27,
+      "a": "hoop:lung:0",
+      "b": "circ1",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 28,
+      "a": "circ0",
+      "b": "hoop:lung:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 1017,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     1021
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 508,
+     "occupied_mask": 32515,
+     "a": 18,
+     "tot_c": 9,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "skin",
+    "flippable_nodes": [
+     "organ:skin",
+     "hub:skin",
+     "hoop:skin:0",
+     "hoop:skin:1",
+     "hoop:skin:2",
+     "hoop:skin:3",
+     "hoop:skin:4",
+     "hoop:skin:5",
+     "hoop:skin:6",
+     "hoop:skin:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 29,
+      "a": "organ:skin",
+      "b": "hub:skin",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 30,
+      "a": "hub:skin",
+      "b": "hoop:skin:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 31,
+      "a": "hub:skin",
+      "b": "hoop:skin:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 32,
+      "a": "hub:skin",
+      "b": "hoop:skin:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 33,
+      "a": "hub:skin",
+      "b": "hoop:skin:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 34,
+      "a": "hub:skin",
+      "b": "hoop:skin:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 35,
+      "a": "hub:skin",
+      "b": "hoop:skin:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 36,
+      "a": "hub:skin",
+      "b": "hoop:skin:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 37,
+      "a": "hub:skin",
+      "b": "hoop:skin:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 38,
+      "a": "hoop:skin:0",
+      "b": "hoop:skin:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 39,
+      "a": "hoop:skin:1",
+      "b": "hoop:skin:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 40,
+      "a": "hoop:skin:2",
+      "b": "hoop:skin:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 41,
+      "a": "hoop:skin:3",
+      "b": "hoop:skin:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 42,
+      "a": "hoop:skin:4",
+      "b": "hoop:skin:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 43,
+      "a": "hoop:skin:5",
+      "b": "hoop:skin:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 44,
+      "a": "hoop:skin:6",
+      "b": "hoop:skin:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 45,
+      "a": "hoop:skin:7",
+      "b": "hoop:skin:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 46,
+      "a": "hub:skin",
+      "b": "circ1",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 47,
+      "a": "hoop:skin:0",
+      "b": "circ2",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 48,
+      "a": "circ1",
+      "b": "hoop:skin:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 6,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     2
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 6,
+     "occupied_mask": 64518,
+     "a": 17,
+     "tot_c": 8,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "liver",
+    "flippable_nodes": [
+     "organ:liver",
+     "hub:liver",
+     "hoop:liver:0",
+     "hoop:liver:1",
+     "hoop:liver:2",
+     "hoop:liver:3",
+     "hoop:liver:4",
+     "hoop:liver:5",
+     "hoop:liver:6",
+     "hoop:liver:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 49,
+      "a": "organ:liver",
+      "b": "hub:liver",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 50,
+      "a": "hub:liver",
+      "b": "hoop:liver:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 51,
+      "a": "hub:liver",
+      "b": "hoop:liver:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 52,
+      "a": "hub:liver",
+      "b": "hoop:liver:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 53,
+      "a": "hub:liver",
+      "b": "hoop:liver:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 54,
+      "a": "hub:liver",
+      "b": "hoop:liver:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 55,
+      "a": "hub:liver",
+      "b": "hoop:liver:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 56,
+      "a": "hub:liver",
+      "b": "hoop:liver:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 57,
+      "a": "hub:liver",
+      "b": "hoop:liver:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 58,
+      "a": "hoop:liver:0",
+      "b": "hoop:liver:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 59,
+      "a": "hoop:liver:1",
+      "b": "hoop:liver:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 60,
+      "a": "hoop:liver:2",
+      "b": "hoop:liver:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 61,
+      "a": "hoop:liver:3",
+      "b": "hoop:liver:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 62,
+      "a": "hoop:liver:4",
+      "b": "hoop:liver:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 63,
+      "a": "hoop:liver:5",
+      "b": "hoop:liver:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 64,
+      "a": "hoop:liver:6",
+      "b": "hoop:liver:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 65,
+      "a": "hoop:liver:7",
+      "b": "hoop:liver:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 66,
+      "a": "hub:liver",
+      "b": "circ2",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 67,
+      "a": "hoop:liver:0",
+      "b": "circ3",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 68,
+      "a": "circ2",
+      "b": "hoop:liver:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 1017,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     1021
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 508,
+     "occupied_mask": 32515,
+     "a": 18,
+     "tot_c": 9,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "brain",
+    "flippable_nodes": [
+     "organ:brain",
+     "hub:brain",
+     "hoop:brain:0",
+     "hoop:brain:1",
+     "hoop:brain:2",
+     "hoop:brain:3",
+     "hoop:brain:4",
+     "hoop:brain:5",
+     "hoop:brain:6",
+     "hoop:brain:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 69,
+      "a": "organ:brain",
+      "b": "hub:brain",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 70,
+      "a": "hub:brain",
+      "b": "hoop:brain:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 71,
+      "a": "hub:brain",
+      "b": "hoop:brain:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 72,
+      "a": "hub:brain",
+      "b": "hoop:brain:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 73,
+      "a": "hub:brain",
+      "b": "hoop:brain:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 74,
+      "a": "hub:brain",
+      "b": "hoop:brain:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 75,
+      "a": "hub:brain",
+      "b": "hoop:brain:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 76,
+      "a": "hub:brain",
+      "b": "hoop:brain:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 77,
+      "a": "hub:brain",
+      "b": "hoop:brain:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 78,
+      "a": "hoop:brain:0",
+      "b": "hoop:brain:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 79,
+      "a": "hoop:brain:1",
+      "b": "hoop:brain:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 80,
+      "a": "hoop:brain:2",
+      "b": "hoop:brain:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 81,
+      "a": "hoop:brain:3",
+      "b": "hoop:brain:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 82,
+      "a": "hoop:brain:4",
+      "b": "hoop:brain:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 83,
+      "a": "hoop:brain:5",
+      "b": "hoop:brain:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 84,
+      "a": "hoop:brain:6",
+      "b": "hoop:brain:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 85,
+      "a": "hoop:brain:7",
+      "b": "hoop:brain:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 86,
+      "a": "hub:brain",
+      "b": "circ3",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 87,
+      "a": "hoop:brain:0",
+      "b": "circ4",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 88,
+      "a": "circ3",
+      "b": "hoop:brain:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 6,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     2
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 6,
+     "occupied_mask": 64518,
+     "a": 17,
+     "tot_c": 8,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   }
+  ]
+ },
+ "Colorectal": {
+  "organs": [
+   "liver",
+   "lung",
+   "bone",
+   "peritoneum"
+  ],
+  "n_nodes": 49,
+  "n_edges": 89,
+  "n_frustrated_native": 32,
+  "per_organ": [
+   {
+    "organ": "liver",
+    "flippable_nodes": [
+     "organ:liver",
+     "hub:liver",
+     "hoop:liver:0",
+     "hoop:liver:1",
+     "hoop:liver:2",
+     "hoop:liver:3",
+     "hoop:liver:4",
+     "hoop:liver:5",
+     "hoop:liver:6",
+     "hoop:liver:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 9,
+      "a": "organ:liver",
+      "b": "hub:liver",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 10,
+      "a": "hub:liver",
+      "b": "hoop:liver:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 11,
+      "a": "hub:liver",
+      "b": "hoop:liver:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 12,
+      "a": "hub:liver",
+      "b": "hoop:liver:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 13,
+      "a": "hub:liver",
+      "b": "hoop:liver:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 14,
+      "a": "hub:liver",
+      "b": "hoop:liver:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 15,
+      "a": "hub:liver",
+      "b": "hoop:liver:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 16,
+      "a": "hub:liver",
+      "b": "hoop:liver:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 17,
+      "a": "hub:liver",
+      "b": "hoop:liver:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 18,
+      "a": "hoop:liver:0",
+      "b": "hoop:liver:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 19,
+      "a": "hoop:liver:1",
+      "b": "hoop:liver:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 20,
+      "a": "hoop:liver:2",
+      "b": "hoop:liver:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 21,
+      "a": "hoop:liver:3",
+      "b": "hoop:liver:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 22,
+      "a": "hoop:liver:4",
+      "b": "hoop:liver:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 23,
+      "a": "hoop:liver:5",
+      "b": "hoop:liver:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 24,
+      "a": "hoop:liver:6",
+      "b": "hoop:liver:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 25,
+      "a": "hoop:liver:7",
+      "b": "hoop:liver:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 26,
+      "a": "hub:liver",
+      "b": "circ0",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 27,
+      "a": "hoop:liver:0",
+      "b": "circ1",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 28,
+      "a": "circ0",
+      "b": "hoop:liver:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 1017,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     1021
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 508,
+     "occupied_mask": 32515,
+     "a": 18,
+     "tot_c": 9,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "lung",
+    "flippable_nodes": [
+     "organ:lung",
+     "hub:lung",
+     "hoop:lung:0",
+     "hoop:lung:1",
+     "hoop:lung:2",
+     "hoop:lung:3",
+     "hoop:lung:4",
+     "hoop:lung:5",
+     "hoop:lung:6",
+     "hoop:lung:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 29,
+      "a": "organ:lung",
+      "b": "hub:lung",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 30,
+      "a": "hub:lung",
+      "b": "hoop:lung:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 31,
+      "a": "hub:lung",
+      "b": "hoop:lung:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 32,
+      "a": "hub:lung",
+      "b": "hoop:lung:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 33,
+      "a": "hub:lung",
+      "b": "hoop:lung:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 34,
+      "a": "hub:lung",
+      "b": "hoop:lung:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 35,
+      "a": "hub:lung",
+      "b": "hoop:lung:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 36,
+      "a": "hub:lung",
+      "b": "hoop:lung:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 37,
+      "a": "hub:lung",
+      "b": "hoop:lung:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 38,
+      "a": "hoop:lung:0",
+      "b": "hoop:lung:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 39,
+      "a": "hoop:lung:1",
+      "b": "hoop:lung:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 40,
+      "a": "hoop:lung:2",
+      "b": "hoop:lung:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 41,
+      "a": "hoop:lung:3",
+      "b": "hoop:lung:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 42,
+      "a": "hoop:lung:4",
+      "b": "hoop:lung:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 43,
+      "a": "hoop:lung:5",
+      "b": "hoop:lung:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 44,
+      "a": "hoop:lung:6",
+      "b": "hoop:lung:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 45,
+      "a": "hoop:lung:7",
+      "b": "hoop:lung:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 46,
+      "a": "hub:lung",
+      "b": "circ1",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 47,
+      "a": "hoop:lung:0",
+      "b": "circ2",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 48,
+      "a": "circ1",
+      "b": "hoop:lung:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 6,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     2
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 6,
+     "occupied_mask": 64518,
+     "a": 17,
+     "tot_c": 8,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "bone",
+    "flippable_nodes": [
+     "organ:bone",
+     "hub:bone",
+     "hoop:bone:0",
+     "hoop:bone:1",
+     "hoop:bone:2",
+     "hoop:bone:3",
+     "hoop:bone:4",
+     "hoop:bone:5",
+     "hoop:bone:6",
+     "hoop:bone:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 49,
+      "a": "organ:bone",
+      "b": "hub:bone",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 50,
+      "a": "hub:bone",
+      "b": "hoop:bone:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 51,
+      "a": "hub:bone",
+      "b": "hoop:bone:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 52,
+      "a": "hub:bone",
+      "b": "hoop:bone:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 53,
+      "a": "hub:bone",
+      "b": "hoop:bone:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 54,
+      "a": "hub:bone",
+      "b": "hoop:bone:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 55,
+      "a": "hub:bone",
+      "b": "hoop:bone:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 56,
+      "a": "hub:bone",
+      "b": "hoop:bone:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 57,
+      "a": "hub:bone",
+      "b": "hoop:bone:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 58,
+      "a": "hoop:bone:0",
+      "b": "hoop:bone:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 59,
+      "a": "hoop:bone:1",
+      "b": "hoop:bone:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 60,
+      "a": "hoop:bone:2",
+      "b": "hoop:bone:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 61,
+      "a": "hoop:bone:3",
+      "b": "hoop:bone:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 62,
+      "a": "hoop:bone:4",
+      "b": "hoop:bone:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 63,
+      "a": "hoop:bone:5",
+      "b": "hoop:bone:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 64,
+      "a": "hoop:bone:6",
+      "b": "hoop:bone:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 65,
+      "a": "hoop:bone:7",
+      "b": "hoop:bone:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 66,
+      "a": "hub:bone",
+      "b": "circ2",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 67,
+      "a": "hoop:bone:0",
+      "b": "circ3",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 68,
+      "a": "circ2",
+      "b": "hoop:bone:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 1017,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     1021
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 508,
+     "occupied_mask": 32515,
+     "a": 18,
+     "tot_c": 9,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   },
+   {
+    "organ": "peritoneum",
+    "flippable_nodes": [
+     "organ:peritoneum",
+     "hub:peritoneum",
+     "hoop:peritoneum:0",
+     "hoop:peritoneum:1",
+     "hoop:peritoneum:2",
+     "hoop:peritoneum:3",
+     "hoop:peritoneum:4",
+     "hoop:peritoneum:5",
+     "hoop:peritoneum:6",
+     "hoop:peritoneum:7"
+    ],
+    "local_edges": [
+     {
+      "idx": 69,
+      "a": "organ:peritoneum",
+      "b": "hub:peritoneum",
+      "kind": "organ_hub",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 70,
+      "a": "hub:peritoneum",
+      "b": "hoop:peritoneum:0",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 71,
+      "a": "hub:peritoneum",
+      "b": "hoop:peritoneum:1",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 72,
+      "a": "hub:peritoneum",
+      "b": "hoop:peritoneum:2",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 73,
+      "a": "hub:peritoneum",
+      "b": "hoop:peritoneum:3",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 74,
+      "a": "hub:peritoneum",
+      "b": "hoop:peritoneum:4",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 75,
+      "a": "hub:peritoneum",
+      "b": "hoop:peritoneum:5",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 76,
+      "a": "hub:peritoneum",
+      "b": "hoop:peritoneum:6",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 77,
+      "a": "hub:peritoneum",
+      "b": "hoop:peritoneum:7",
+      "kind": "spoke",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 78,
+      "a": "hoop:peritoneum:0",
+      "b": "hoop:peritoneum:1",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 79,
+      "a": "hoop:peritoneum:1",
+      "b": "hoop:peritoneum:2",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 80,
+      "a": "hoop:peritoneum:2",
+      "b": "hoop:peritoneum:3",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 81,
+      "a": "hoop:peritoneum:3",
+      "b": "hoop:peritoneum:4",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 82,
+      "a": "hoop:peritoneum:4",
+      "b": "hoop:peritoneum:5",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 83,
+      "a": "hoop:peritoneum:5",
+      "b": "hoop:peritoneum:6",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 84,
+      "a": "hoop:peritoneum:6",
+      "b": "hoop:peritoneum:7",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 85,
+      "a": "hoop:peritoneum:7",
+      "b": "hoop:peritoneum:0",
+      "kind": "hoop",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 86,
+      "a": "hub:peritoneum",
+      "b": "circ3",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": false
+     },
+     {
+      "idx": 87,
+      "a": "hoop:peritoneum:0",
+      "b": "circ4",
+      "kind": "return",
+      "J": 0.999,
+      "frustrated_native": true
+     },
+     {
+      "idx": 88,
+      "a": "circ3",
+      "b": "hoop:peritoneum:0",
+      "kind": "approach",
+      "J": 0.999,
+      "frustrated_native": false
+     }
+    ],
+    "native_config": 6,
+    "native_frustrated": 8,
+    "native_frustrated_occupiable": 7,
+    "frustration_index": 5,
+    "n_ground_states": 2,
+    "rim_weave_min_frustration": 9,
+    "rim_weave_n_configs": 8,
+    "rim_weave_best": [
+     2
+    ],
+    "closed_niche_min_frustration": 18,
+    "closed_niche_n_configs": 2,
+    "all_landing_frustrated_min": 17,
+    "W_star_over_J": 9.0,
+    "W_star_witness": {
+     "config": 6,
+     "occupied_mask": 64518,
+     "a": 17,
+     "tot_c": 8,
+     "missed": 1
+    },
+    "W_star_over_J_landing_only": 9.0,
+    "cycle_length_counts": {
+     "3": 10,
+     "4": 11,
+     "5": 12,
+     "6": 12,
+     "7": 12,
+     "8": 13,
+     "9": 12,
+     "10": 4,
+     "11": 2
+    },
+    "n_odd_cycles": 48,
+    "n_even_cycles": 40,
+    "n_triangles": 10,
+    "triangles_with_a_frustrated_edge_native": 10
+   }
+  ]
+ }
+}

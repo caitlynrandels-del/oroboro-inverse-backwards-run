@@ -1,0 +1,32 @@
+==> Python app
+    entry: /workspace/inverse-backwards-run/launcher/jobs/inverse/main.py
+==> running /workspace/inverse-backwards-run/launcher/jobs/inverse/main.py
+[oro-job inverse 2026-12-03 16:05:51 UTC] stage preflight: python3 preflight.py
+    PREFLIGHT bit-identical 125/125 (new options off vs original); closed-loop smoke checks ok=True
+[oro-job inverse 2026-12-03 16:06:00 UTC] stage preflight ok (9 s)
+[oro-job inverse 2026-12-03 16:06:00 UTC] stage topology: python3 weave_solver.py
+    Prostate bone nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Prostate lung nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Prostate liver nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Prostate lymph nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    ER+ Breast bone nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    ER+ Breast lung nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    ER+ Breast liver nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    ER+ Breast brain nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Lung lung nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Lung bone nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Lung liver nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Lung brain nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Melanoma lung nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Melanoma skin nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Melanoma liver nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Melanoma brain nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Colorectal liver nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Colorectal lung nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Colorectal bone nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+    Colorectal peritoneum nativeF 8 occF 7 FI 5 rim 9 closed 18 W*/J 9.0 land 9.0 cycles {'3': 10, '4': 11, '5': 12, '6': 12, '7': 12, '8': 13, '9': 12, '10': 4, '11': 2} odd 48
+[oro-job inverse 2026-12-03 16:06:33 UTC] stage topology ok (33 s)
+[oro-job inverse 2026-12-03 16:06:33 UTC] stage params: python3 make_params.py
+    verified True committed True corrections 0 omega* 9.0
+[oro-job inverse 2026-12-03 16:06:33 UTC] stage params ok (0 s)
+[oro-job inverse 2026-12-03 16:06:33 UTC] job finished

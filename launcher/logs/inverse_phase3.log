@@ -1,0 +1,7 @@
+
+===== 2026-12-03 10:37:47 CST python3 phase3_monitor.py (cwd /workspace/inverse-backwards-run/code)
+                 config  months  frac_shed_must_be_0  frac_exit_must_be_0  b_req_max  dorm_on_open_edges_max
+0    A0_native_baseline  120000                  1.0               0.6441    0.54267                      18
+1  A1_Sstar_closed_loop  120000                  0.0               0.0000    0.00000                       0
+2   S1_static_rim_weave  120000                  0.0               0.0000    0.00000                       0
+written phase3 files

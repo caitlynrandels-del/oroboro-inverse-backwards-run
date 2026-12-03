@@ -1,0 +1,161 @@
+{
+ "stages": [
+  {
+   "stage": "preflight",
+   "cmd": [
+    "preflight.py"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 16:05:51 UTC",
+   "end": "2026-12-03 16:06:00 UTC",
+   "seconds": 9,
+   "log": "launcher/logs/inverse_preflight.log"
+  },
+  {
+   "stage": "topology",
+   "cmd": [
+    "weave_solver.py"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 16:06:00 UTC",
+   "end": "2026-12-03 16:06:33 UTC",
+   "seconds": 33,
+   "log": "launcher/logs/inverse_topology.log"
+  },
+  {
+   "stage": "params",
+   "cmd": [
+    "make_params.py"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 16:06:33 UTC",
+   "end": "2026-12-03 16:06:33 UTC",
+   "seconds": 0,
+   "log": "launcher/logs/inverse_params.log"
+  },
+  {
+   "stage": "verify",
+   "cmd": [
+    "verify_forward.py",
+    "arms_spec.json5",
+    "spec_ladder.json",
+    "spec_static.json",
+    "spec_param.json",
+    "spec_residual.json",
+    "spec_timing.json"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 10:06:39 CST",
+   "end": "2026-12-03 10:33:31 CST",
+   "seconds": 1613,
+   "log": "launcher/logs/inverse_verify.log"
+  },
+  {
+   "stage": "verify",
+   "cmd": [
+    "verify_forward.py",
+    "arms_spec.json5",
+    "spec_ladder.json",
+    "spec_static.json",
+    "spec_param.json",
+    "spec_residual.json",
+    "spec_timing.json",
+    "spec_levy.json"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 10:35:56 CST",
+   "end": "2026-12-03 10:37:46 CST",
+   "seconds": 111,
+   "log": "launcher/logs/inverse_verify.log"
+  },
+  {
+   "stage": "backward",
+   "cmd": [
+    "backward_solver.py"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 10:37:46 CST",
+   "end": "2026-12-03 10:37:47 CST",
+   "seconds": 1,
+   "log": "launcher/logs/inverse_backward.log"
+  },
+  {
+   "stage": "phase3",
+   "cmd": [
+    "phase3_monitor.py"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 10:37:47 CST",
+   "end": "2026-12-03 10:38:05 CST",
+   "seconds": 18,
+   "log": "launcher/logs/inverse_phase3.log"
+  },
+  {
+   "stage": "analyze",
+   "cmd": [
+    "analyze.py"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 10:38:05 CST",
+   "end": "2026-12-03 10:38:06 CST",
+   "seconds": 0,
+   "log": "launcher/logs/inverse_analyze.log"
+  },
+  {
+   "stage": "charts",
+   "cmd": [
+    "charts.py"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 10:40:34 CST",
+   "end": "2026-12-03 10:40:37 CST",
+   "seconds": 3,
+   "log": "launcher/logs/inverse_charts.log"
+  },
+  {
+   "stage": "docs",
+   "cmd": [
+    "make_docs.py"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 10:40:39 CST",
+   "end": "2026-12-03 10:40:40 CST",
+   "seconds": 0,
+   "log": "launcher/logs/inverse_docs.log"
+  },
+  {
+   "stage": "guard",
+   "cmd": [
+    "/workspace/inverse-backwards-run/provenance/hash_originals.py",
+    "/workspace/inverse-backwards-run/provenance/originals_sha256_AFTER.json"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 10:40:40 CST",
+   "end": "2026-12-03 10:40:47 CST",
+   "seconds": 7,
+   "log": "launcher/logs/inverse_guard.log"
+  },
+  {
+   "stage": "guard_compare",
+   "cmd": [
+    "guard_compare.py"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 10:40:47 CST",
+   "end": "2026-12-03 10:40:47 CST",
+   "seconds": 0,
+   "log": "launcher/logs/inverse_guard_compare.log"
+  },
+  {
+   "stage": "zip",
+   "cmd": [
+    "make_zip.py"
+   ],
+   "rc": 0,
+   "start": "2026-12-03 10:40:47 CST",
+   "end": "2026-12-03 10:40:49 CST",
+   "seconds": 2,
+   "log": "launcher/logs/inverse_zip.log"
+  }
+ ]
+}

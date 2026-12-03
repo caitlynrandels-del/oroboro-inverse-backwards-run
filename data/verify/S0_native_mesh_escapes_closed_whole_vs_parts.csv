@@ -1,0 +1,21 @@
+cancer,k,bit_identical,overt_whole,overt_parts,breach_whole,breach_parts,arm
+Prostate,0,True,1,1,1,1,S0_native_mesh_escapes_closed
+Prostate,1,True,1,1,1,1,S0_native_mesh_escapes_closed
+Prostate,2,True,0,0,0,0,S0_native_mesh_escapes_closed
+Prostate,3,True,1,1,1,1,S0_native_mesh_escapes_closed
+ER+ Breast,0,True,0,0,0,0,S0_native_mesh_escapes_closed
+ER+ Breast,1,True,2,2,2,2,S0_native_mesh_escapes_closed
+ER+ Breast,2,True,0,0,0,0,S0_native_mesh_escapes_closed
+ER+ Breast,3,True,4,4,4,4,S0_native_mesh_escapes_closed
+Lung,0,True,0,0,0,0,S0_native_mesh_escapes_closed
+Lung,1,True,2,2,2,2,S0_native_mesh_escapes_closed
+Lung,2,True,1,1,1,1,S0_native_mesh_escapes_closed
+Lung,3,True,0,0,0,0,S0_native_mesh_escapes_closed
+Melanoma,0,True,3,3,3,3,S0_native_mesh_escapes_closed
+Melanoma,1,True,0,0,0,0,S0_native_mesh_escapes_closed
+Melanoma,2,True,1,1,1,1,S0_native_mesh_escapes_closed
+Melanoma,3,True,2,2,2,2,S0_native_mesh_escapes_closed
+Colorectal,0,True,0,0,0,0,S0_native_mesh_escapes_closed
+Colorectal,1,True,1,1,1,1,S0_native_mesh_escapes_closed
+Colorectal,2,True,1,1,1,1,S0_native_mesh_escapes_closed
+Colorectal,3,True,3,3,3,3,S0_native_mesh_escapes_closed
