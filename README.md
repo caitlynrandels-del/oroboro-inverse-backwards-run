@@ -36,3 +36,8 @@ These are the earlier, unchanged public trees this run was compared with or copi
 ## What was left out
 
 `source_copy/` (local snapshots of the original trees) and compressed raw verify dumps were not uploaded. See `SKIPPED_FILES.md`. The copies were skipped because they are large and, in several cases, already on GitHub in the repositories listed above.
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
